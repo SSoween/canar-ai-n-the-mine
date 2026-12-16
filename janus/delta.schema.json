@@ -1,0 +1,613 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "canar-ai-n-the-mine — delta quotidien (sortie du LLM, appliquée par apply_delta.py)",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "top_changes",
+  "contradiction",
+  "caveat"
+ ],
+ "properties": {
+  "period": {
+   "type": "string",
+   "maxLength": 60
+  },
+  "alert": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "level",
+    "summary",
+    "change_reason"
+   ],
+   "properties": {
+    "level": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 4
+    },
+    "summary": {
+     "type": "string",
+     "maxLength": 300
+    },
+    "change_reason": {
+     "type": "string",
+     "maxLength": 200
+    }
+   }
+  },
+  "top_changes": {
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "title",
+     "strength",
+     "domain",
+     "fact",
+     "mechanism",
+     "effect",
+     "sources"
+    ],
+    "properties": {
+     "title": {
+      "type": "string",
+      "maxLength": 110
+     },
+     "strength": {
+      "type": "string",
+      "enum": [
+       "fort",
+       "faible"
+      ]
+     },
+     "domain": {
+      "type": "string",
+      "enum": [
+       "Géopolitique",
+       "Énergie",
+       "Chaînes d'appro.",
+       "Cyber",
+       "Climat",
+       "Santé",
+       "Social & instit.",
+       "Préparation officielle"
+      ]
+     },
+     "fact": {
+      "type": "string",
+      "maxLength": 300
+     },
+     "mechanism": {
+      "type": "string",
+      "maxLength": 300
+     },
+     "effect": {
+      "type": "string",
+      "maxLength": 300
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^(F[0-9]+|[0-9]+)$"
+      },
+      "maxItems": 6
+     }
+    }
+   }
+  },
+  "domains": {
+   "type": "array",
+   "maxItems": 8,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "note"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "enum": [
+       "geo",
+       "energie",
+       "supply",
+       "cyber",
+       "climat",
+       "sante",
+       "social",
+       "prep"
+      ]
+     },
+     "level": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+     },
+     "note": {
+      "type": "string",
+      "maxLength": 120
+     }
+    }
+   }
+  },
+  "theaters": {
+   "type": "array",
+   "maxItems": 6,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "note"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "enum": [
+       "mo",
+       "ru",
+       "ap",
+       "eu",
+       "am",
+       "af"
+      ]
+     },
+     "level": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+     },
+     "note": {
+      "type": "string",
+      "maxLength": 260
+     }
+    }
+   }
+  },
+  "watch": {
+   "type": "array",
+   "maxItems": 7,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "note"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "enum": [
+       "pan",
+       "gaz",
+       "eng",
+       "sab",
+       "h5n",
+       "res",
+       "tau"
+      ]
+     },
+     "level": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+     },
+     "note": {
+      "type": "string",
+      "maxLength": 260
+     },
+     "local": {
+      "type": "string",
+      "maxLength": 160
+     }
+    }
+   }
+  },
+  "indicators": {
+   "type": "array",
+   "maxItems": 5,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "current"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "current": {
+      "type": "string",
+      "maxLength": 200
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "loin",
+       "approche",
+       "franchi"
+      ]
+     }
+    }
+   }
+  },
+  "focus_metrics": {
+   "type": "array",
+   "maxItems": 10,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "name",
+     "value",
+     "context"
+    ],
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "value": {
+      "type": "string",
+      "maxLength": 40
+     },
+     "context": {
+      "type": "string",
+      "maxLength": 220
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "ok",
+       "surveille",
+       "alerte"
+      ]
+     }
+    }
+   }
+  },
+  "focus_cascade": {
+   "type": "array",
+   "maxItems": 8,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "stage",
+     "status"
+    ],
+    "properties": {
+     "stage": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "en_cours",
+       "surveille",
+       "inactif"
+      ]
+     },
+     "effect": {
+      "type": "string",
+      "maxLength": 220
+     }
+    }
+   }
+  },
+  "scenarios": {
+   "type": "array",
+   "maxItems": 6,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "justification"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+     },
+     "p30": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "v",
+       "lo",
+       "hi"
+      ],
+      "properties": {
+       "v": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "lo": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "hi": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       }
+      }
+     },
+     "p90": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "v",
+       "lo",
+       "hi"
+      ],
+      "properties": {
+       "v": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "lo": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "hi": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       }
+      }
+     },
+     "p1y": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "v",
+       "lo",
+       "hi"
+      ],
+      "properties": {
+       "v": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "lo": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       },
+       "hi": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+       }
+      }
+     },
+     "justification": {
+      "type": "string",
+      "maxLength": 400
+     }
+    }
+   }
+  },
+  "hypotheses_update": {
+   "type": "array",
+   "maxItems": 10,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "text",
+     "verdict",
+     "comment"
+    ],
+    "properties": {
+     "text": {
+      "type": "string"
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "juste",
+       "faux",
+       "indetermine",
+       "nouveau"
+      ]
+     },
+     "comment": {
+      "type": "string",
+      "maxLength": 220
+     }
+    }
+   }
+  },
+  "hypotheses_new": {
+   "type": "array",
+   "maxItems": 2,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "text",
+     "comment",
+     "eval_date"
+    ],
+    "properties": {
+     "text": {
+      "type": "string",
+      "maxLength": 140
+     },
+     "comment": {
+      "type": "string",
+      "maxLength": 220
+     },
+     "eval_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+     }
+    }
+   }
+  },
+  "calendar_add": {
+   "type": "array",
+   "maxItems": 4,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "date",
+     "label",
+     "why"
+    ],
+    "properties": {
+     "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+     },
+     "label": {
+      "type": "string",
+      "maxLength": 90
+     },
+     "why": {
+      "type": "string",
+      "maxLength": 160
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^(F[0-9]+|[0-9]+)$"
+      },
+      "maxItems": 6
+     }
+    }
+   }
+  },
+  "calendar_remove": {
+   "type": "array",
+   "maxItems": 8,
+   "items": {
+    "type": "string"
+   }
+  },
+  "radar_add": {
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "title",
+     "why",
+     "decision"
+    ],
+    "properties": {
+     "title": {
+      "type": "string",
+      "maxLength": 110
+     },
+     "why": {
+      "type": "string",
+      "maxLength": 260
+     },
+     "decision": {
+      "type": "string",
+      "enum": [
+       "suivre",
+       "verifier",
+       "ignorer"
+      ]
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^(F[0-9]+|[0-9]+)$"
+      },
+      "maxItems": 6
+     }
+    }
+   }
+  },
+  "radar_remove": {
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "type": "string"
+   }
+  },
+  "drills_add": {
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "date",
+     "zone",
+     "title",
+     "what",
+     "verdict"
+    ],
+    "properties": {
+     "date": {
+      "type": "string",
+      "maxLength": 20
+     },
+     "zone": {
+      "type": "string",
+      "maxLength": 40
+     },
+     "title": {
+      "type": "string",
+      "maxLength": 110
+     },
+     "what": {
+      "type": "string",
+      "maxLength": 240
+     },
+     "rumor": {
+      "type": "string",
+      "maxLength": 240
+     },
+     "verdict": {
+      "type": "string",
+      "enum": [
+       "test_officiel",
+       "exercice_sur_table",
+       "rumeur_infondee",
+       "a_confirmer"
+      ]
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^(F[0-9]+|[0-9]+)$"
+      },
+      "maxItems": 6
+     }
+    }
+   }
+  },
+  "contradiction": {
+   "type": "string",
+   "maxLength": 320
+  },
+  "caveat": {
+   "type": "string",
+   "maxLength": 260
+  }
+ }
+}

@@ -2,11 +2,12 @@
 """Étape 3 : valide un rapport (Claude ou Janus) puis le publie dans data/ du dépôt.
 
 Usage :
-  python3 publish.py report.json --check-only          # valide seulement (aussi utile pour le test A/B)
-  python3 publish.py report.json --repo ..              # écrit data/AAAA-MM-JJ.json + data/index.json
-  python3 publish.py report.json --repo .. --git        # + git add / commit / push
-Le push utilise les identifiants git déjà configurés sur la machine (clé de déploiement conseillée).
-Aucun jeton dans ce script. Dépendance optionnelle : pip install jsonschema (sinon contrôles de base).
+  python3 publish.py report.json --check-only                     # valide seulement
+  python3 publish.py report.json --check-only --prev ../data/X.json  # + contrôles de continuité avec la veille
+  python3 publish.py report.json --repo ..                         # écrit data/AAAA-MM-JJ.json + data/index.json
+  python3 publish.py report.json --repo .. --git                   # + git add / commit / push
+Le push utilise les identifiants git déjà configurés sur la machine (clé de déploiement). Aucun jeton ici.
+Dépendance conseillée : jsonschema (sinon contrôles de base).
 """
 import argparse, json, re, subprocess, sys
 from pathlib import Path
@@ -14,9 +15,22 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 LABELS = ["VERT", "JAUNE", "ORANGE", "ROUGE", "NOIR"]
 DOMAIN_IDS = {"geo", "energie", "supply", "cyber", "climat", "sante", "social", "prep"}
+THEATERS = {"mo", "ru", "ap", "eu", "am"}
+CHANNELS = {"pan", "gaz", "eng", "sab", "h5n", "res", "tau"}
 
 
-def validate(r, schema):
+def _strings(o):
+    if isinstance(o, str):
+        yield o
+    elif isinstance(o, list):
+        for x in o:
+            yield from _strings(x)
+    elif isinstance(o, dict):
+        for x in o.values():
+            yield from _strings(x)
+
+
+def validate(r, schema, prev=None):
     """Renvoie (erreurs, avertissements). Une erreur bloque la publication."""
     errors, warns = [], []
     try:
@@ -30,7 +44,6 @@ def validate(r, schema):
                 errors.append(f"champ manquant : {k}")
     if errors:
         return errors, warns
-    # Contrôles de cohérence que JSON Schema ne sait pas exprimer
     ids = [d["id"] for d in r["domains"]]
     if set(ids) != DOMAIN_IDS or len(ids) != 8:
         errors.append("domains : il faut exactement les 8 ids, sans doublon")
@@ -51,12 +64,40 @@ def validate(r, schema):
             errors.append(f"impacts : scénario inconnu {i['scenario_id']}")
     known = {s["n"] for s in r["sources"]}
     cited = {n for c in r["top_changes"] for n in c["sources"]}
+    cited |= {n for k in ("drills", "radar", "calendar") for x in r.get(k, []) for n in x.get("sources", [])}
     cited |= {int(n) for n in re.findall(r"\[(\d+)\]", json.dumps(r, ensure_ascii=False))}
     if cited - known:
         errors.append(f"sources citées mais absentes : {sorted(cited - known)}")
+    if any(re.search(r"\[F\d+\]", s) for s in _strings(r)):
+        errors.append("références [F..] non résolues dans le texte")
+    if r.get("theaters") is not None and not THEATERS <= {t["id"] for t in r["theaters"]}:
+        errors.append("theaters : les 5 régions mo, ru, ap, eu, am sont obligatoires")
+    if r.get("watch") is not None and not CHANNELS <= {w["id"] for w in r["watch"]}:
+        errors.append("watch : les 7 canaux pan, gaz, eng, sab, h5n, res, tau sont obligatoires")
+    if not r.get("contradiction"):
+        warns.append("contradiction vide (contre-lecture obligatoire)")
+    for c in r.get("calendar", []):
+        if c["date"] < r["date"]:
+            warns.append(f"calendrier : échéance passée {c['date']} {c['label'][:40]}")
     for d in r["domains"]:
         if len(d["note"]) > 120:
             warns.append(f"domaine {d['id']} : note de {len(d['note'])} caractères (cible ≤ 120)")
+    # Continuité avec le rapport précédent
+    if prev:
+        if r["date"] <= prev["date"]:
+            errors.append(f"date {r['date']} pas postérieure au rapport précédent {prev['date']}")
+        pn = {s["n"]: s.get("url") for s in prev["sources"]}
+        cn = {s["n"]: s.get("url") for s in r["sources"]}
+        lost = [n for n in pn if n not in cn or cn[n] != pn[n]]
+        if lost:
+            errors.append(f"sources : numéros supprimés ou modifiés (ajout en fin seulement) : {lost[:10]}")
+        ph = {h["text"] for h in prev["hypotheses"]}
+        if ph - {h["text"] for h in r["hypotheses"]}:
+            errors.append("hypothèses : une hypothèse du rapport précédent a disparu")
+        due = [h["text"][:60] for h in r["hypotheses"] if h["verdict"] in ("indetermine", "nouveau")
+               and h.get("eval_date") and h["eval_date"] < r["date"]]
+        if due:
+            warns.append(f"hypothèses échues non tranchées : {due}")
     return errors, warns
 
 
@@ -64,6 +105,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("report")
     ap.add_argument("--repo", default=str(HERE.parent))
+    ap.add_argument("--prev", help="rapport précédent, pour les contrôles de continuité")
     ap.add_argument("--check-only", action="store_true")
     ap.add_argument("--git", action="store_true")
     a = ap.parse_args()
@@ -72,7 +114,8 @@ def main():
     raw = re.sub(r"^```(?:json)?|```$", "", raw, flags=re.I).strip()
     r = json.loads(raw)
     schema = json.loads((Path(a.repo) / "schema.json").read_text(encoding="utf-8"))
-    errors, warns = validate(r, schema)
+    prev = json.loads(Path(a.prev).read_text(encoding="utf-8")) if a.prev else None
+    errors, warns = validate(r, schema, prev)
     for w in warns:
         print("[avertissement]", w)
     if errors:

@@ -1,0 +1,2168 @@
+{
+ "schema": 1,
+ "generator": "claude",
+ "date": "2026-12-11",
+ "period": "9 – 11 décembre 2026",
+ "config": {
+  "zone": "Monde, focus Canada / Québec",
+  "situation": "urbain, maison, famille",
+  "frequence": "quotidien"
+ },
+ "alert": {
+  "level": 2,
+  "label": "ORANGE",
+  "summary": "Crise énergétique mondiale en cours (Ormuz perturbé depuis février, escalade États-Unis–Iran) ; au Québec, l'effet reste un choc de prix, pas une rupture d'approvisionnement.",
+  "change_reason": ""
+ },
+ "domains": [
+  {
+   "id": "geo",
+   "name": "Géopolitique",
+   "level": 3,
+   "note": "Netanyahou évincé, Eisenkot Premier ministre ; Poutine vise tout Donetsk d'ici le printemps [180][181]."
+  },
+  {
+   "id": "energie",
+   "name": "Énergie",
+   "level": 3,
+   "note": "Brent 89,70 $ (9/12), puis 86,92 $ en séance le 11/12, plus bas depuis août [182][180]."
+  },
+  {
+   "id": "supply",
+   "name": "Chaînes d'appro.",
+   "level": 2,
+   "note": "Distillats É.-U. +5,9 Mb (sem. du 4/12), 4 Mb de plus que prévu [182]."
+  },
+  {
+   "id": "social",
+   "name": "Social & instit.",
+   "level": 2,
+   "note": "Québec : taxe sur les carburants −7 ¢/L dès le 21/12 ; Fed à 4–4,25 % (9/12) [184][185]."
+  },
+  {
+   "id": "prep",
+   "name": "Préparation officielle",
+   "level": 2,
+   "note": "Stratégie de sécurité nationale (29/10) ; Japon : appel national à 3-7 jours de réserves (2/11) [12][22]."
+  },
+  {
+   "id": "cyber",
+   "name": "Cyber",
+   "level": 1,
+   "note": "Assurance-chômage hors ligne dans au moins 8 États américains, cyberattaque présumée (9/12) [186]."
+  },
+  {
+   "id": "climat",
+   "name": "Climat",
+   "level": 1,
+   "note": "Saison des feux close (4e pire) ; risque hivernal sur la pointe électrique québécoise."
+  },
+  {
+   "id": "sante",
+   "name": "Santé",
+   "level": 1,
+   "note": "Rougeole terminée ; Ebola RDC (urgence OMS) ; décès suspect de peste en Sibérie (oct.), non confirmé [15][23][27]."
+  }
+ ],
+ "top_changes": [
+  {
+   "title": "Israël change de Premier ministre, Washington vote pour freiner la guerre : le pétrole recule",
+   "strength": "fort",
+   "domain": "Géopolitique",
+   "fact": "Le 10/12, Gadi Eisenkot obtient la confiance de la Knesset et remplace Netanyahou. La Chambre des représentants adopte de justesse une résolution pour arrêter la guerre contre l'Iran sans autorisation du Congrès. Le Brent tombe à 86,92 $ en séance le 11/12, plus bas depuis août [180].",
+   "mechanism": "Les deux votes rendent moins probables de nouvelles frappes sur l'Iran, donc le marché retire une partie de la prime de risque. Mais la résolution peut être bloquée par un veto et les attaques en mer continuent.",
+   "effect": "Carburants à la baisse à court terme. Théâtre Moyen-Orient maintenu en N3. Nouvelle hypothèse : pas de frappe israélienne sur l'Iran d'ici le 31/12.",
+   "sources": [
+    180
+   ]
+  },
+  {
+   "title": "Québec : baisse de 7 ¢/L de la taxe sur l'essence, le diesel et le mazout",
+   "strength": "fort",
+   "domain": "Social & instit.",
+   "fact": "Le Point économique du 10/12 réduit la taxe sur les carburants de 7 ¢/L du 21/12/2026 au 31/12/2027 : 12,2 ¢/L pour l'essence, 13,2 ¢/L pour le mazout, diesel compris. Le gouvernement invoque la hausse des prix due aux tensions mondiales [184].",
+   "mechanism": "Effet direct sur le budget d'un ménage (≈ 3,50 $ par plein de 50 L) et sur le coût du transport routier. La mesure ne change rien aux quantités disponibles.",
+   "effect": "Ce n'est pas une allocation : l'hypothèse « aucune allocation de diesel au Québec d'ici le 31/12 » reste ouverte.",
+   "sources": [
+    184
+   ]
+  },
+  {
+   "title": "Le Qatar accuse l'Iran d'avoir frappé un méthanier ; Ormuz fermé dès janvier aux navires passés par Israël",
+   "strength": "faible",
+   "domain": "Énergie",
+   "fact": "Le Qatar accuse l'Iran d'avoir frappé le méthanier Umm Slal le 7/12, deuxième méthanier touché en une semaine. L'Iran annonce que les navires faisant escale en Israël à partir du 1/1/2027 seront interdits d'Ormuz pendant 24 mois [183][187].",
+   "mechanism": "Le GNL qatari alimente l'Europe et l'Asie. Si les méthaniers deviennent des cibles, l'Europe achète plus de GNL américain, ce qui soutient les prix du gaz en Amérique du Nord.",
+   "effect": "Corrige le rapport du 9/12 (« auteur inconnu »). Canal « Gaz et GNL » maintenu en N2.",
+   "sources": [
+    183,
+    187
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "brent-140",
+   "name": "Brent au-dessus de 140 $ (clôture)",
+   "p30": {
+    "v": 5,
+    "lo": 3,
+    "hi": 10
+   },
+   "p90": {
+    "v": 13,
+    "lo": 7,
+    "hi": 22
+   },
+   "p1y": {
+    "v": 20,
+    "lo": 10,
+    "hi": 33
+   },
+   "confidence": 1,
+   "trigger": "Arrêt > 14 jours du contournement saoudien ou fermeture de la route sud d'Ormuz",
+   "justification": "Brent sous 90 $ en séance [35] et diplomatie active [33] ; ~ Ormuz reste fermé et les Houthis frappent encore l'Arabie saoudite [38]. Incertitude élevée."
+  },
+  {
+   "id": "diesel-nord-est",
+   "name": "Rupture ou allocation de diesel / mazout dans le nord-est (camions, livraisons, chauffage)",
+   "p30": {
+    "v": 5,
+    "lo": 3,
+    "hi": 10
+   },
+   "p90": {
+    "v": 18,
+    "lo": 10,
+    "hi": 30
+   },
+   "p1y": {
+    "v": 22,
+    "lo": 12,
+    "hi": 35
+   },
+   "confidence": 1,
+   "trigger": "Stocks de distillats de la côte Est à un nouveau creux, arrêt de la raffinerie de Lévis ou allocation annoncée",
+   "justification": "Prix en recul et spéculation en baisse [61][64], mais stocks américains 8 % sous la moyenne, côte Est ~30 % [51][52] ; Lévis fournit ~70 % des carburants du Québec [56]. → L'hiver accentue la tension."
+  },
+  {
+   "id": "bypass-saoudien",
+   "name": "Mise hors service durable (> 14 j) de l'oléoduc Est-Ouest ou de Yanbu",
+   "p30": {
+    "v": 8,
+    "lo": 3,
+    "hi": 15
+   },
+   "p90": {
+    "v": 15,
+    "lo": 8,
+    "hi": 25
+   },
+   "p1y": {
+    "v": 20,
+    "lo": 10,
+    "hi": 35
+   },
+   "confidence": 1,
+   "trigger": "Frappe confirmée avec arrêt annoncé de plus de 2 semaines",
+   "justification": "Frappes répétées en octobre mais arrêts jusqu'ici temporaires [5]. Incertitude élevée."
+  },
+  {
+   "id": "inflation-ca-4",
+   "name": "Inflation canadienne (IPC) au-dessus de 4 %",
+   "p30": {
+    "v": 5,
+    "lo": 2,
+    "hi": 10
+   },
+   "p90": {
+    "v": 15,
+    "lo": 9,
+    "hi": 25
+   },
+   "p1y": {
+    "v": 25,
+    "lo": 15,
+    "hi": 40
+   },
+   "confidence": 2,
+   "trigger": "Essence > 2,00 $/L en moyenne nationale ou IPC hors essence > 3 %",
+   "justification": "IPC hors essence à 2,2 % [7] ; ~ la baisse du brut et de l'essence [35][37] réduit le risque de diffusion aux autres prix."
+  },
+  {
+   "id": "cyber-infra-ca",
+   "name": "Cyberattaque perturbant un service essentiel au Canada (eau, électricité, santé)",
+   "p30": {
+    "v": 3,
+    "lo": 1,
+    "hi": 6
+   },
+   "p90": {
+    "v": 8,
+    "lo": 4,
+    "hi": 14
+   },
+   "p1y": {
+    "v": 18,
+    "lo": 10,
+    "hi": 30
+   },
+   "confidence": 1,
+   "trigger": "Alerte du Centre cyber sur un incident touchant un opérateur d'infrastructure",
+   "justification": "Pas d'incident majeur en octobre [11] ; ~ le contexte de guerre augmente le risque d'acteurs étatiques."
+  },
+  {
+   "id": "reseau-qc-pointe",
+   "name": "Délestages ou coupures tournantes au Québec lors d'une pointe de froid",
+   "p30": {
+    "v": 2,
+    "lo": 1,
+    "hi": 5
+   },
+   "p90": {
+    "v": 8,
+    "lo": 3,
+    "hi": 15
+   },
+   "p1y": {
+    "v": 10,
+    "lo": 4,
+    "hi": 20
+   },
+   "confidence": 1,
+   "trigger": "Vague de froid extrême avec appel public d'Hydro-Québec à réduire la consommation",
+   "justification": "Marge de puissance hivernale serrée (non vérifié pour cet hiver). Incertitude élevée."
+  }
+ ],
+ "impacts": [
+  {
+   "scenario_id": "brent-140",
+   "eau": 0,
+   "alim": 2,
+   "energie": 3,
+   "sante": 1,
+   "mobilite": 3,
+   "info": 0,
+   "securite": 1
+  },
+  {
+   "scenario_id": "diesel-nord-est",
+   "eau": 2,
+   "alim": 3,
+   "energie": 3,
+   "sante": 2,
+   "mobilite": 3,
+   "info": 0,
+   "securite": 2
+  },
+  {
+   "scenario_id": "bypass-saoudien",
+   "eau": 0,
+   "alim": 2,
+   "energie": 3,
+   "sante": 1,
+   "mobilite": 3,
+   "info": 0,
+   "securite": 1
+  },
+  {
+   "scenario_id": "inflation-ca-4",
+   "eau": 0,
+   "alim": 2,
+   "energie": 2,
+   "sante": 1,
+   "mobilite": 2,
+   "info": 0,
+   "securite": 1
+  },
+  {
+   "scenario_id": "cyber-infra-ca",
+   "eau": 2,
+   "alim": 1,
+   "energie": 2,
+   "sante": 2,
+   "mobilite": 1,
+   "info": 2,
+   "securite": 2
+  },
+  {
+   "scenario_id": "reseau-qc-pointe",
+   "eau": 1,
+   "alim": 1,
+   "energie": 3,
+   "sante": 2,
+   "mobilite": 1,
+   "info": 2,
+   "securite": 2
+  }
+ ],
+ "indicators": [
+  {
+   "name": "Brent (clôture quotidienne)",
+   "current": "89,70 $ (clôture 9/12) ; 86,92 $ en séance le 11/12, plus bas depuis le 27/8 [182][180]",
+   "up": "> 140 $ pendant 5 jours",
+   "down": "< 90 $ pendant 1 mois",
+   "status": "approche"
+  },
+  {
+   "name": "Trafic du détroit d'Ormuz",
+   "current": "mesures contradictoires : 2 transits le 6/12 (PortWatch) ; ~35 navires escortés par jour du 6 au 9/12 (UANI) ; base ~85 [189][190]",
+   "up": "route sud fermée ou pétrolier escorté touché",
+   "down": "> 50 % du niveau d'avant-guerre pendant 2 semaines",
+   "status": "approche"
+  },
+  {
+   "name": "Stocks de distillats É.-U. (EIA, hebdo)",
+   "current": "+5,9 Mb sem. du 4/12 (≈ 112,7 Mb, calcul à partir du 27/11) ; brut +2,4 Mb [182]",
+   "up": "< 95 Mb ou allocation annoncée au Québec",
+   "down": "> 115 Mb",
+   "status": "loin"
+  },
+  {
+   "name": "Diesel au Québec (prix de détail moyen)",
+   "current": "≈ 2,39 $/L (Régie, sem. du 2/11)",
+   "up": "> 2,75 $/L ou rupture locale signalée",
+   "down": "< 2,00 $/L",
+   "status": "loin"
+  },
+  {
+   "name": "Infrastructures pétrolières saoudiennes",
+   "current": "menaces iraniennes contre oléoducs et terminaux du Golfe (3/12) ; Houthis : Ras Tanura et Jazan (25–26/11) [159][137]",
+   "up": "arrêt > 14 jours de l'oléoduc Est-Ouest ou de Yanbu",
+   "down": "1 mois sans frappe",
+   "status": "approche"
+  }
+ ],
+ "actions": [
+  {
+   "level": 0,
+   "text": "Avoir 72 h d'autonomie : eau (6 L par personne), nourriture, lampe, radio à piles",
+   "status": "afaire",
+   "priority": "mois"
+  },
+  {
+   "level": 1,
+   "text": "Garder le réservoir d'essence au-dessus de la moitié, sans stocker de carburant",
+   "status": "afaire",
+   "priority": "mois"
+  },
+  {
+   "level": 1,
+   "text": "Mettre à jour les renouvellements d'ordonnance de la famille",
+   "status": "afaire",
+   "priority": "mois"
+  },
+  {
+   "level": 2,
+   "text": "Si chauffage au mazout ou propane : faire le plein avant décembre et vérifier le contrat de livraison",
+   "status": "afaire",
+   "priority": "urgent"
+  },
+  {
+   "level": 2,
+   "text": "Budget : simuler +15 % sur carburant et chauffage, et l'effet de la hausse de taux sur l'hypothèque",
+   "status": "afaire",
+   "priority": "mois"
+  },
+  {
+   "level": 2,
+   "text": "Constituer progressivement 2 semaines de denrées non périssables et de produits courants",
+   "status": "afaire",
+   "priority": "mois"
+  },
+  {
+   "level": 2,
+   "text": "Tester détecteurs de fumée et de CO ; prévoir couvertures et vêtements chauds pour une panne",
+   "status": "afaire",
+   "priority": "mois"
+  },
+  {
+   "level": 2,
+   "text": "Faire des achats de panique ou des réserves massives d'essence",
+   "status": "interdit"
+  },
+  {
+   "level": 3,
+   "text": "Prévoir une source de chaleur d'appoint homologuée pour l'intérieur (jamais de BBQ ni de génératrice dedans)",
+   "status": "afaire",
+   "priority": "plus_tard"
+  },
+  {
+   "level": 3,
+   "text": "Plan familial : point de rencontre, contacts sur papier, rôle de chacun",
+   "status": "afaire",
+   "priority": "plus_tard"
+  },
+  {
+   "level": 3,
+   "text": "Garder de l'argent comptant pour 1 à 2 semaines de dépenses essentielles",
+   "status": "afaire",
+   "priority": "plus_tard"
+  },
+  {
+   "level": 3,
+   "text": "Réduire les trajets non essentiels : covoiturage, télétravail si possible",
+   "status": "afaire",
+   "priority": "plus_tard"
+  },
+  {
+   "level": 3,
+   "text": "Si une allocation de diesel est annoncée : prévoir des livraisons d'épicerie et de pharmacie plus lentes, regrouper les achats",
+   "status": "afaire",
+   "priority": "plus_tard"
+  }
+ ],
+ "hypotheses": [
+  {
+   "text": "Le trafic d'Ormuz ne dépassera pas 50 % du niveau d'avant-guerre d'ici le 30/11",
+   "verdict": "juste",
+   "comment": "≈ 28 % de l'avant-guerre mi-novembre ; guerre des mines en cours [115][143].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "Le Brent restera au-dessus de 100 $ en moyenne en novembre",
+   "verdict": "faux",
+   "comment": "Après 103–108 $ début novembre, le Brent est tombé entre 89 et 97 $ : moyenne nettement sous 100 $ [125][138].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "Aucune mesure d'allocation de diesel ou de mazout au Québec d'ici fin novembre",
+   "verdict": "juste",
+   "comment": "Aucune allocation signalée au 30/11 ; stocks américains en légère hausse [134].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "L'IPC canadien d'octobre restera entre 2,8 % et 3,6 %",
+   "verdict": "juste",
+   "comment": "3,1 % publié le 16/11 [54].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "La Banque du Canada relèvera encore son taux le 9 décembre",
+   "verdict": "juste",
+   "comment": "Hausse à 2,75 % le 9/12, deuxième d'affilée [175].",
+   "eval_date": "2026-12-09"
+  },
+  {
+   "text": "Pas de reprise des frappes américaines sur l'Iran dans les 2 semaines suivant les élections américaines du 3/11",
+   "verdict": "faux",
+   "comment": "Frappe américaine sur Qeshm le 17/11 [72] : le verdict « juste » du 17/11 était une erreur.",
+   "eval_date": "2026-11-17"
+  },
+  {
+   "text": "Aucune frappe iranienne sur des infrastructures pétrolières du Golfe d'ici le 18/11",
+   "verdict": "juste",
+   "comment": "Aucune installation pétrolière à terre touchée ; l'Iran a visé des bases américaines (Koweït, Bahreïn) et un navire d'ADNOC [73].",
+   "eval_date": "2026-11-18"
+  },
+  {
+   "text": "Le prix moyen de l'essence au Québec baisse d'au moins 5 ¢/L d'ici le 30/11",
+   "verdict": "indetermine",
+   "comment": "Baisse générale rapportée, mais aucun relevé fiable de la moyenne québécoise pour trancher [144].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "Aucun accord de réouverture d'Ormuz n'est annoncé d'ici le 30/11",
+   "verdict": "juste",
+   "comment": "Aucun accord ; Téhéran maintient ses sept conditions, sans progrès [143].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "Le sommet de Shenzhen ne débouche sur aucun accord écrit sur l'Iran ou l'Ukraine",
+   "verdict": "juste",
+   "comment": "Déclaration sur l'énergie et le nucléaire (médias d'État chinois) ; rien d'écrit sur l'Iran ni l'Ukraine [102].",
+   "eval_date": "2026-11-20"
+  },
+  {
+   "text": "Aucune installation pétrolière à terre d'un pays du Golfe n'est frappée par l'Iran d'ici le 30/11",
+   "verdict": "juste",
+   "comment": "Ras Tanura et Jazan visés par les Houthis, pas par l'Iran ; au Koweït, la cible était militaire [132][137].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "Aucune nouvelle frappe américaine sur le territoire iranien entre le 19/11 et le 30/11",
+   "verdict": "juste",
+   "comment": "Aucune frappe confirmée sur le sol iranien ; un drone poseur de mines détruit en mer. Frappe sur Hengam revendiquée par l'Iran, non confirmée [143][115].",
+   "eval_date": "2026-11-30"
+  },
+  {
+   "text": "La Pologne n'invoque pas l'article 4 de l'OTAN d'ici le 15/12",
+   "verdict": "indetermine",
+   "comment": "Conseil de l'Atlantique Nord réuni le 23/11 sans article 4 ; « soutien fort » promis [128].",
+   "eval_date": "2026-12-15"
+  },
+  {
+   "text": "Aucune mesure d'allocation de diesel ou de mazout au Québec d'ici le 31/12",
+   "verdict": "indetermine",
+   "comment": "Aucune allocation au 11/12 ; Québec baisse plutôt la taxe de 7 ¢/L dès le 21/12 [184].",
+   "eval_date": "2026-12-31"
+  },
+  {
+   "text": "Le trafic d'Ormuz reste sous 50 % du niveau d'avant-guerre au 31/12",
+   "verdict": "indetermine",
+   "comment": "Mesures contradictoires : 2 transits le 6/12 (PortWatch) contre ~35 navires escortés par jour du 6 au 9/12 (UANI), pour ~85 avant-guerre [189][190].",
+   "eval_date": "2026-12-31"
+  },
+  {
+   "text": "Le nouveau gouvernement israélien ne frappe pas le territoire iranien d'ici le 31/12",
+   "verdict": "nouveau",
+   "comment": "Eisenkot pourrait s'éloigner des appels de Netanyahou à reprendre les frappes, selon des analystes [180].",
+   "eval_date": "2026-12-31"
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "October Sees Near Daily Strikes on Ships in Hormuz",
+   "publisher": "USNI News",
+   "date": "2026-10-09",
+   "url": "https://news.usni.org/2026/10/09/october-sees-near-daily-strikes-on-ships-in-hormuz"
+  },
+  {
+   "n": 2,
+   "title": "Iran steps up Hormuz surveillance: attacks soar, oil flows crash again",
+   "publisher": "Al Jazeera",
+   "date": "2026-10-14",
+   "url": "https://www.aljazeera.com/news/2026/10/14/iran-steps-up-hormuz-surveillance-attacks-soar-oil-flows-crash-again"
+  },
+  {
+   "n": 3,
+   "title": "Iran's Revolutionary Guard reports two tankers on fire in Strait of Hormuz as talks continue",
+   "publisher": "Euronews",
+   "date": "2026-10-30",
+   "url": "https://www.euronews.com/2026/10/30/irans-revolutionary-guard-reports-two-tankers-on-fire-in-strait-of-hormuz-as-talks-continu"
+  },
+  {
+   "n": 4,
+   "title": "Yemen government forces strike Sanaa and Saada as Houthis claim Aramco attack",
+   "publisher": "The National",
+   "date": "2026-10-04",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/10/04/yemen-government-forces-strike-sanaa-and-saada-as-houthis-claim-aramco-attack/"
+  },
+  {
+   "n": 5,
+   "title": "Houthis report Saudi reprisals after oil sites set ablaze in wave of strikes",
+   "publisher": "Iraqi News (source secondaire)",
+   "date": "2026-10-24",
+   "url": "https://www.iraqinews.com/arab-world-news/houthis-report-saudi-reprisals-after-oil-sites-set-ablaze-in-wave-of-strikes/"
+  },
+  {
+   "n": 6,
+   "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%",
+   "publisher": "Banque du Canada",
+   "date": "2026-10-28",
+   "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/"
+  },
+  {
+   "n": 7,
+   "title": "Canadian inflation ticked higher in September (données Statistique Canada)",
+   "publisher": "RBC Economics",
+   "date": "2026-10-19",
+   "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/canadian-inflation-ticked-higher-in-september/"
+  },
+  {
+   "n": 8,
+   "title": "Brent crude oil",
+   "publisher": "Trading Economics",
+   "date": "2026-10-30",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "n": 9,
+   "title": "Crude Oil Prices: Brent - Europe (DCOILBRENTEU)",
+   "publisher": "FRED, Federal Reserve Bank of St. Louis",
+   "date": "2026-10-27",
+   "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+  },
+  {
+   "n": 10,
+   "title": "Global diesel shortage likely to last into 2027 as storage tanks drain",
+   "publisher": "Hydrocarbon Processing (Reuters)",
+   "date": "2026-09",
+   "url": "https://hydrocarbonprocessing.com/news/2026/09/global-diesel-shortage-likely-to-last-into-2027-as-storage-tanks-drain/"
+  },
+  {
+   "n": 11,
+   "title": "Alerts and advisories",
+   "publisher": "Centre canadien pour la cybersécurité",
+   "date": "2026-10-28",
+   "url": "https://www.cyber.gc.ca/en/alerts-advisories"
+  },
+  {
+   "n": 12,
+   "title": "Prime Minister Carney launches The Plan for a Stronger Canada",
+   "publisher": "Cabinet du premier ministre",
+   "date": "2026-10-29",
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/10/29/prime-minister-carney-launches-plan-stronger-canada-strengthen"
+  },
+  {
+   "n": 13,
+   "title": "New national security strategy calls for worst-case scenario preparations including 'war'",
+   "publisher": "CP24 (La Presse canadienne)",
+   "date": "2026-10-29",
+   "url": "https://www.cp24.com/news/canada/2026/10/29/new-national-security-strategy-calls-for-worst-case-scenario-preparations-including-war/"
+  },
+  {
+   "n": 14,
+   "title": "IEA says 325 million barrels of emergency oil released, with 75 million still to come",
+   "publisher": "Euronews",
+   "date": "2026-10-03",
+   "url": "https://www.euronews.com/2026/10/03/iea-says-325-million-barrels-of-emergency-oil-released-with-75-million-still-to-come"
+  },
+  {
+   "n": 15,
+   "title": "Multi-jurisdictional measles outbreak is over",
+   "publisher": "Agence de la santé publique du Canada",
+   "date": "2026-10-19",
+   "url": "https://www.canada.ca/en/public-health/news/2026/10/multi-jurisdictional-measles-outbreak-is-over.html"
+  },
+  {
+   "n": 16,
+   "title": "How are fertilizer markets coping with the continued closure of the Strait of Hormuz?",
+   "publisher": "IFPRI",
+   "date": "2026",
+   "url": "https://www.ifpri.org/blog/how-are-fertilizer-markets-coping-with-the-continued-closure-of-the-strait-of-hormuz/"
+  },
+  {
+   "n": 17,
+   "title": "Canada takes a page from the Saudi oil playbook (Reuters column)",
+   "publisher": "BOE Report",
+   "date": "2026-10-27",
+   "url": "https://boereport.com/2026/10/27/canada-takes-a-page-from-the-saudi-oil-playbook-bousso/"
+  },
+  {
+   "n": 18,
+   "title": "Semaine de la sécurité civile",
+   "publisher": "Gouvernement du Québec",
+   "date": "2026-05",
+   "url": "https://www.quebec.ca/securite-situations-urgence/se-preparer/maison/semaine-de-la-securite-civile"
+  },
+  {
+   "n": 19,
+   "title": "Shipping through Strait of Hormuz slows almost to a standstill (données Kpler)",
+   "publisher": "Sigmalive (source secondaire)",
+   "date": "2026-11",
+   "url": "https://en.sigmalive.com/shipping-through-strait-of-hormuz-slows-almost-to-a-standstill/"
+  },
+  {
+   "n": 20,
+   "title": "Iran says \"ball is in the U.S. court\" on deal to end war",
+   "publisher": "CBS News (live)",
+   "date": "2026-11",
+   "url": "https://cbsnews.com/live-updates/iran-war-us-trump-negotiations-midterms"
+  },
+  {
+   "n": 21,
+   "title": "Brent Crude $110: falls 3 percent after OPEC+ hold",
+   "publisher": "FinanceFeeds",
+   "date": "2026-11-02",
+   "url": "https://financefeeds.com/brent-crude-oil-price-110-monday-after-opec-plus-holds-december-targets-29-november-2027-meeting-bull-120-bear-104/"
+  },
+  {
+   "n": 22,
+   "title": "Japan joins UK in urging households to prepare week-long emergency supplies",
+   "publisher": "IBTimes UK (source secondaire)",
+   "date": "2026-11",
+   "url": "https://www.ibtimes.co.uk/japan-households-three-days-emergency-supplies-1828131"
+  },
+  {
+   "n": 23,
+   "title": "Ebola (Bundibugyo) outbreak, DRC/Uganda: weekly bulletin",
+   "publisher": "OMS Afrique",
+   "date": "2026",
+   "url": "https://www.afro.who.int/publications/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly"
+  },
+  {
+   "n": 24,
+   "title": "Crude oil slips to $103 as markets track US midterm results",
+   "publisher": "HDFC Sky (source secondaire)",
+   "date": "2026-11-04",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-november-4-2026-brent-slips-to-103-2-as-investors-watch-us-midterm-polls"
+  },
+  {
+   "n": 25,
+   "title": "US strikes Iran's Qeshm Island ahead of midterm elections",
+   "publisher": "Euronews",
+   "date": "2026-11-03",
+   "url": "https://www.euronews.com/2026/11/03/us-strikes-irans-qeshm-island-ahead-of-midterm-elections"
+  },
+  {
+   "n": 26,
+   "title": "Iran says US reply to Hormuz plan 'unconvincing'; Trump confirms strikes",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-04",
+   "url": "https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes"
+  },
+  {
+   "n": 27,
+   "title": "'No plague case' in Siberia, Russia tells WHO as assessments continue",
+   "publisher": "ONU Info",
+   "date": "2026-10",
+   "url": "https://news.un.org/en/story/2026/10/1168547"
+  },
+  {
+   "n": 28,
+   "title": "2026 midterm election updates as fallout begins over sweeping Democratic victories",
+   "publisher": "CBS News (live)",
+   "date": "2026-11-04",
+   "url": "https://www.cbsnews.com/live-updates/election-day-2026-midterms/"
+  },
+  {
+   "n": 29,
+   "title": "Iran says U.S. election results show Americans reject war, as Trump says he'd do it again",
+   "publisher": "CBS News (live)",
+   "date": "2026-11-05",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-midterms-strait-of-hormuz/"
+  },
+  {
+   "n": 30,
+   "title": "Brent crude slides as political shift chips away at war risk premium",
+   "publisher": "Tradingpedia (source secondaire)",
+   "date": "2026-11-05",
+   "url": "https://tradingpedia.com/2026/11/05/brent-crude-slides-as-political-shift-chips-away-at-war-risk-premium"
+  },
+  {
+   "n": 31,
+   "title": "Brent plunges 18% in a week to two-month low",
+   "publisher": "Equentis (source secondaire)",
+   "date": "2026-11-05",
+   "url": "https://www.equentis.com/blog/crude-oil-prices-crash-brent-plunges-18-in-a-week-to-two-month-low-is-80-next/"
+  },
+  {
+   "n": 32,
+   "title": "Iran allows Indian ships Hormuz transit",
+   "publisher": "News Today (source secondaire)",
+   "date": "2026-11-05",
+   "url": "https://newstodaynet.com/2026/11/05/iran-allows-indian-ships-hormuz-transit/"
+  },
+  {
+   "n": 33,
+   "title": "Qatar PM to meet Trump: what's the latest on US-Iran negotiations?",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-09",
+   "url": "https://www.aljazeera.com/news/2026/11/9/qatar-pm-to-meet-trump-whats-the-latest-on-us-iran-negotiations"
+  },
+  {
+   "n": 34,
+   "title": "Iran says Strait of Hormuz will stay closed until U.S. meets demands",
+   "publisher": "Haaretz",
+   "date": "2026-11-10",
+   "url": "https://www.haaretz.com/middle-east-news/iran/2026-11-10/ty-article/iran-says-strait-of-hormuz-will-stay-closed-until-u-s-meets-demands/000001a1-c658-df80-a9e3-e6fc56fb0000"
+  },
+  {
+   "n": 35,
+   "title": "Brent crude briefly dips below $90 for first time since August on Iran hopes",
+   "publisher": "CNBC",
+   "date": "2026-11-10",
+   "url": "https://www.cnbc.com/2026/11/10/oil-prices-trump-iran.html"
+  },
+  {
+   "n": 36,
+   "title": "Global oil prices have dropped. Here's what that means for drivers",
+   "publisher": "ABC News (Australie)",
+   "date": "2026-11-10",
+   "url": "https://www.abc.net.au/news/2026-11-10/fuel-update-oil-prices-drop-midterms-iran-ukraine/107364786"
+  },
+  {
+   "n": 37,
+   "title": "Price of gas, diesel in the Greater Toronto Area to drop by 11 cents on Wednesday",
+   "publisher": "CP24",
+   "date": "2026-11-02",
+   "url": "https://cp24.com/local/toronto/2026/11/02/price-of-gas-diesel-in-the-greater-toronto-area-to-drop-by-11-cents-on-wednesday/"
+  },
+  {
+   "n": 38,
+   "title": "Saudis report new attacks amid escalation with Houthis",
+   "publisher": "AAP / AP (via The Senior)",
+   "date": "2026-11-09",
+   "url": "https://www.thesenior.com.au/story/9387819/saudis-report-new-attacks-amid-escalation-with-houthis/"
+  },
+  {
+   "n": 39,
+   "title": "Qatar to present Trump with $8 billion Hormuz deal: report",
+   "publisher": "Iran International (média d'opposition, source secondaire)",
+   "date": "2026-11-09",
+   "url": "https://www.iranintl.com/en/202611094583"
+  },
+  {
+   "n": 40,
+   "title": "Hormuz Strait will 'never return' to pre-war status, Iran's Ghalibaf says",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-11",
+   "url": "https://www.aljazeera.com/news/2026/11/11/strait-of-hormuz-will-never-return-to-pre-war-status-ghalibaf"
+  },
+  {
+   "n": 41,
+   "title": "Iran denies $8B deal to reopen Strait of Hormuz, insists on conditions for US talks",
+   "publisher": "Türkiye Today (source secondaire)",
+   "date": "2026-11",
+   "url": "https://www.turkiyetoday.com/region/iran-denies-8b-deal-to-reopen-strait-of-hormuz-insists-on-conditions-for-us-talks-3232080"
+  },
+  {
+   "n": 42,
+   "title": "Oil sinks to $94 as Iran's $8 billion Hormuz deal heads to Trump",
+   "publisher": "OilPrice.com",
+   "date": "2026-11",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Sinks-to-94-as-Irans-8-Billion-Hormuz-Deal-Heads-to-Trump.html"
+  },
+  {
+   "n": 43,
+   "title": "Oil price today: Brent rebounds to $93 despite a massive OPEC+ output surge",
+   "publisher": "Invezz (source secondaire)",
+   "date": "2026-11-11",
+   "url": "https://invezz.com/sg/news/2026/11/11/oil-price-today-brent-rebounds-to-dollar93-despite-a-massive-opec-output-surge/"
+  },
+  {
+   "n": 44,
+   "title": "Trump says \"we don't need a deal with Iran,\" as Tehran sticks to its demands",
+   "publisher": "CBS News (live)",
+   "date": "2026-11-12",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-nuclear-strait-of-hormuz/"
+  },
+  {
+   "n": 45,
+   "title": "US denies Iran's claim that it destroyed US radar in Bahrain",
+   "publisher": "ABC News (live)",
+   "date": "2026-11",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-americans-tired-forever-wars-araghchi/?id=137967256"
+  },
+  {
+   "n": 46,
+   "title": "Brent crude oil price today",
+   "publisher": "GoldOilPrice (source secondaire)",
+   "date": "2026-11-13",
+   "url": "https://goldoilprice.com/oil-price/brent"
+  },
+  {
+   "n": 47,
+   "title": "Bahrain reports Iranian attack, IRGC says air base targeted",
+   "publisher": "ABC News (live)",
+   "date": "2026-11-15",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-americans-tired-forever-wars-araghchi/?id=137967256"
+  },
+  {
+   "n": 48,
+   "title": "Iran Update, November 15, 2026",
+   "publisher": "Critical Threats (AEI) / ISW",
+   "date": "2026-11-15",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-november-15-2026-6afa2b8bbe2ed"
+  },
+  {
+   "n": 49,
+   "title": "Crude oil falls as global supply surplus fears intensify",
+   "publisher": "HDFC Sky (source secondaire)",
+   "date": "2026-11-16",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-november-16-2026-brent-falls-1percent-to-94-86-wti-slips-below-88-as-supply-surplus-looms"
+  },
+  {
+   "n": 50,
+   "title": "Oil crashed. Your diesel didn't.",
+   "publisher": "Energy News Beat (source secondaire)",
+   "date": "2026-11-09",
+   "url": "https://energynewsbeat.co/crude-oil/oil-crashed-your-diesel-didnt/"
+  },
+  {
+   "n": 51,
+   "title": "US crude stocks, gasoline and distillate inventories rise, EIA says",
+   "publisher": "BOE Report (Reuters)",
+   "date": "2026-11-12",
+   "url": "https://boereport.com/2026/11/12/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-3/"
+  },
+  {
+   "n": 52,
+   "title": "Short-Term Energy Outlook (stocks de distillats de la côte Est)",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-10",
+   "url": "https://www.eia.gov/outlooks/steo/"
+  },
+  {
+   "n": 53,
+   "title": "Heating oil price surge: DOE announces emergency reserve release",
+   "publisher": "American Action Forum",
+   "date": "2026-11",
+   "url": "https://www.americanactionforum.org/insight/heating-oil-price-surge-doe-announces-emergency-reserve-release/"
+  },
+  {
+   "n": 54,
+   "title": "Canada's inflation was steady at 3.1 per cent in October, StatCan says",
+   "publisher": "Global News (La Presse canadienne)",
+   "date": "2026-11-16",
+   "url": "https://globalnews.ca/news/12152552/canada-inflation-2026/"
+  },
+  {
+   "n": 55,
+   "title": "Bulletin hebdomadaire des prix des produits pétroliers, semaine du 2 novembre 2026",
+   "publisher": "Régie de l'énergie du Québec",
+   "date": "2026-11-02",
+   "url": "https://www.regie-energie.qc.ca/storage/app/media/consommateurs/informations-pratiques/prix-petrole/publications/Publications-hebdomadaires/Bulletin/bulletin.pdf"
+  },
+  {
+   "n": 56,
+   "title": "Number 1 transportation fuels distributor in Quebec",
+   "publisher": "Valero (site de l'entreprise)",
+   "date": "2026",
+   "url": "https://www.valero.com/Company"
+  },
+  {
+   "n": 57,
+   "title": "Weekly U.S. days of supply of total distillate",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "2026-10-07",
+   "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=W_EPD0_VSD_NUS_DAYS&f=W"
+  },
+  {
+   "n": 58,
+   "title": "Amid an energy crisis, the world is drawing on its oil reserves. Why doesn't Canada have any?",
+   "publisher": "CBC News",
+   "date": "2026-03",
+   "url": "https://www.cbc.ca/news/business/canada-oil-reserves-9.7126115"
+  },
+  {
+   "n": 59,
+   "title": "Autumn 2000 fuel protests: the last time high gas prices brought UK to a standstill",
+   "publisher": "Yahoo News UK",
+   "date": "2026",
+   "url": "https://uk.news.yahoo.com/autumn-2000-fuel-protests-last-164000889.html"
+  },
+  {
+   "n": 60,
+   "title": "Crude oil prices fall on global supply surplus outlook",
+   "publisher": "HDFC Sky (source secondaire)",
+   "date": "2026-11-17",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-november-17-2026-brent-falls-0-7percent-to-91-8-wti-slips-to-85-2-as-surplus-looms"
+  },
+  {
+   "n": 61,
+   "title": "Diesel dips below $6, but the relief still lags gasoline",
+   "publisher": "Energy News Beat (source secondaire, chiffres AAA)",
+   "date": "2026-11-16",
+   "url": "https://energynewsbeat.co/diesel/diesel-dips-below-6-but-the-relief-still-lags-gasoline/"
+  },
+  {
+   "n": 62,
+   "title": "Brent stuck near $93 as Hormuz tanker attacks offset Gulf export surge",
+   "publisher": "OilPrice.com",
+   "date": "2026-11",
+   "url": "https://oilprice.com/Energy/Energy-General/Brent-Stuck-Near-93-as-Hormuz-Tanker-Attacks-Offset-Gulf-Export-Surge.html"
+  },
+  {
+   "n": 63,
+   "title": "Morning highlights: Iran calls dams, ports and power plants near US bases \"dual-use\"",
+   "publisher": "Cornerstone Futures (source secondaire)",
+   "date": "2026-11",
+   "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-iran-calls-dams-ports-and-power-plants-near-us-bases-dual-use-as-oil-holds-ne"
+  },
+  {
+   "n": 64,
+   "title": "US diesel futures see bullish bets drop as supply squeeze eases",
+   "publisher": "Bloomberg (payant : titre et résumé seulement)",
+   "date": "2026-11-16",
+   "url": "https://bloomberg.com/news/articles/2026-11-16/hedge-funds-slash-bullish-bets-on-us-diesel-to-january-low"
+  },
+  {
+   "n": 65,
+   "title": "Ukraine strike collapses section of bridge to occupied Crimea in blow to Putin",
+   "publisher": "CNN",
+   "date": "2026-11-17",
+   "url": "https://www.cnn.com/2026/11/17/europe/ukraine-russia-kerch-bridge-intl-hnk"
+  },
+  {
+   "n": 66,
+   "title": "Entire section of Crimean Bridge collapses after 'seven-phase operation,' Zelensky reveals",
+   "publisher": "The Kyiv Independent",
+   "date": "2026-11-17",
+   "url": "https://kyivindependent.com/ukrainian-forces-reportedly-strike-crimean-bridge-after-russian-missiles-hit-kyiv-bridges/"
+  },
+  {
+   "n": 67,
+   "title": "Recent Ukrainian attacks have reduced Russia's oil processing capacity by 30%",
+   "publisher": "Hydrocarbon Processing (Reuters)",
+   "date": "2026-11",
+   "url": "https://hydrocarbonprocessing.com/news/2026/11/recent-ukrainian-attacks-have-reduced-russias-oil-processing-capacity-by-30/"
+  },
+  {
+   "n": 68,
+   "title": "A restless and difficult night in the Baltics as NATO fighter jets fail to shoot down drone",
+   "publisher": "Euronews",
+   "date": "2026-11-11",
+   "url": "https://www.euronews.com/2026/11/11/a-restless-and-difficult-night-in-the-baltics-as-nato-fighter-jets-fail-to-shoot-down-dron"
+  },
+  {
+   "n": 69,
+   "title": "China confirms Xi-Trump-Putin meeting in first three-way summit",
+   "publisher": "CNBC",
+   "date": "2026-11-16",
+   "url": "https://www.cnbc.com/2026/11/16/trump-xi-putin-ukraine-nuclear-tariffs-russia-iran-.html"
+  },
+  {
+   "n": 70,
+   "title": "Trump, Putin and Xi Jinping expected to meet in first-ever trilateral of its kind",
+   "publisher": "CBS News",
+   "date": "2026-11",
+   "url": "https://www.cbsnews.com/news/trump-putin-xi-jinping-meeting-china-us-russia-talks/"
+  },
+  {
+   "n": 71,
+   "title": "Chinese military activity around Taiwan (49 aircraft, 6 warships in 24 hours)",
+   "publisher": "Taipei Times",
+   "date": "2026-11-04",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/04/2003867122"
+  },
+  {
+   "n": 72,
+   "title": "Iran war: U.S. strikes on Qeshm, Gulf retaliation, Strait of Hormuz (live updates)",
+   "publisher": "CBS News",
+   "date": "2026-11-17",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz/"
+  },
+  {
+   "n": 73,
+   "title": "Iran widens Gulf attacks, firing on a US air base in Kuwait and at targets in Bahrain",
+   "publisher": "AP / US News",
+   "date": "2026-11-18",
+   "url": "https://www.usnews.com/news/world/articles/2026-11-18/iran-widens-gulf-attacks-firing-on-a-us-air-base-in-kuwait-and-at-targets-in-bahrain"
+  },
+  {
+   "n": 74,
+   "title": "Oil prices drop despite escalating U.S.-Iran conflict",
+   "publisher": "OilPrice.com",
+   "date": "2026-11-18",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Drop-Despite-Escalating-US-Iran-Conflict.html"
+  },
+  {
+   "n": 75,
+   "title": "Iraq's oil production soars to 2019 high as Hormuz flows surge (IEA)",
+   "publisher": "OilPrice.com",
+   "date": "2026-11-13",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraqs-Oil-Production-Soars-to-2019-High-as-Hormuz-Flows-Surge.html"
+  },
+  {
+   "n": 76,
+   "title": "Iran attacks Bahrain, Kuwait; US hits Iran's Qeshm",
+   "publisher": "Gulf News",
+   "date": "2026-11-18",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-attacks-bahrain-kuwait-drone-threats-keep-gulf-on-high-alert-as-us-hits-irans-qeshm-1.500751444"
+  },
+  {
+   "n": 77,
+   "title": "'The symbol of the occupation': Ukraine destroys span of Kerch bridge",
+   "publisher": "PBS NewsHour",
+   "date": "2026-11-17",
+   "url": "https://www.pbs.org/newshour/world/the-symbol-of-the-occupation-ukraine-destroys-span-of-kerch-bridge-linking-russia-with-crimea"
+  },
+  {
+   "n": 78,
+   "title": "US envoy Kushner claims progress made towards agreement to end war in Ukraine",
+   "publisher": "The Irish Times (FT)",
+   "date": "2026-11-16",
+   "url": "https://www.irishtimes.com/world/europe/2026/11/16/ukraine-strikes-crimean-bridge-in-record-drone-attack/"
+  },
+  {
+   "n": 79,
+   "title": "Trump, Xi and Putin in Shenzhen for APEC",
+   "publisher": "CNBC",
+   "date": "2026-11-18",
+   "url": "https://www.cnbc.com/2026/11/18/trump-xi-putin-china-apec.html"
+  },
+  {
+   "n": 80,
+   "title": "What is Trump hoping to achieve at APEC meeting in China?",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-18",
+   "url": "https://www.aljazeera.com/news/2026/11/18/what-is-trump-hoping-to-achieve-at-apec-meeting-in-china"
+  },
+  {
+   "n": 81,
+   "title": "Carney heads to China to meet with President Xi, leaders from across Pacific Rim",
+   "publisher": "CTV News (La Presse canadienne)",
+   "date": "2026-11-16",
+   "url": "https://www.ctvnews.ca/politics/article/carney-heads-to-china-to-meet-with-president-xi-leaders-from-across-pacific-rim/"
+  },
+  {
+   "n": 82,
+   "title": "US bank outage: What caused Chase problems and Zelle payment delays?",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-17",
+   "url": "https://www.aljazeera.com/news/2026/11/17/us-bank-outage-what-caused-chase-problems-and-zelle-payment-delays"
+  },
+  {
+   "n": 83,
+   "title": "Euro area inflation hits 4%, paving way for more ECB rate hikes",
+   "publisher": "The Irish Times",
+   "date": "2026-11-18",
+   "url": "https://www.irishtimes.com/business/2026/11/18/euro-area-inflation-hits-4-paving-way-for-more-ecb-rate-hikes/"
+  },
+  {
+   "n": 84,
+   "title": "Colorado residents get FEMA test alert as blackout rumors spread",
+   "publisher": "Denver Gazette (AP, Washington Examiner)",
+   "date": "2026-11-17",
+   "url": "https://www.denvergazette.com/2026/11/17/colorado-residents-get-fema-test-alert-as-blackout-rumors-spread/"
+  },
+  {
+   "n": 85,
+   "title": "Test du système Québec En Alerte",
+   "publisher": "Gouvernement du Québec (Sécurité intérieure)",
+   "date": "2026-11-13",
+   "url": "https://www.quebec.ca/nouvelles/actualites/details/test-du-systeme-quebec-en-alerte-73027"
+  },
+  {
+   "n": 86,
+   "title": "France announces a tabletop blackout exercise, but the date is unconfirmed",
+   "publisher": "Pasquale Pillitteri (vérification)",
+   "date": "2026",
+   "url": "https://pasqualepillitteri.it/en/news/34141/france-announces-a-tabletop-blackout-exercise-but-the-date"
+  },
+  {
+   "n": 87,
+   "title": "Could everything be broken? Grounded jets, Microsoft outage, AI chaos make some wonder",
+   "publisher": "AP (via WCAX)",
+   "date": "2026-11-15",
+   "url": "https://www.wcax.com/2026/11/15/could-everything-be-broken-grounded-jets-microsoft-outage-ai-chaos-make-some-wonder/"
+  },
+  {
+   "n": 88,
+   "title": "Is Europe's gas storage really 75% full? It is lower, and a record low for the date (GIE AGSI+)",
+   "publisher": "OilPriceAPI",
+   "date": "2026-11-13",
+   "url": "https://www.oilpriceapi.com/blog/europe-gas-storage-record-low-fact-check-november-2026"
+  },
+  {
+   "n": 89,
+   "title": "Retail fertilizer prices mixed first week of November",
+   "publisher": "DTN",
+   "date": "2026-11-11",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/11/11/retail-fertilizer-prices-mixed-first"
+  },
+  {
+   "n": 90,
+   "title": "Analysts warn farmers to prepare for high fertilizer prices through spring 2027",
+   "publisher": "Fertilizer Daily",
+   "date": "2026-05-28",
+   "url": "https://www.fertilizerdaily.com/20260528-analysts-warn-farmers-to-mentally-prepare-for-high-prices-through-spring-2027/"
+  },
+  {
+   "n": 91,
+   "title": "Bomb found near ethanol plant in central Illinois forces evacuations",
+   "publisher": "NPR Illinois",
+   "date": "2026-11-14",
+   "url": "https://www.nprillinois.org/2026-11-14/bomb-found-near-ethanol-plant-in-central-illinois-forces-evacuations"
+  },
+  {
+   "n": 92,
+   "title": "Avian influenza A(H5N1) human cases – United States – update",
+   "publisher": "ECDC",
+   "date": "2026-11-09",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-11-09"
+  },
+  {
+   "n": 93,
+   "title": "Électricité : le réseau québécois vulnérable au froid extrême, selon une étude",
+   "publisher": "Noovo Info",
+   "date": "date non vérifiée",
+   "url": "https://www.noovo.info/nouvelle/electricite-le-reseau-quebecois-vulnerable-au-froid-extreme-selon-une-etude.html"
+  },
+  {
+   "n": 94,
+   "title": "Around 10% of Toronto mortgage holders could have trouble refinancing in 2027: BoC",
+   "publisher": "BNN Bloomberg",
+   "date": "2026-06-09",
+   "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/06/09/around-10-per-cent-of-toronto-mortgage-holders-could-have-trouble-refinancing-in-2027-boc/"
+  },
+  {
+   "n": 95,
+   "title": "EU enters winter with lowest gas reserves in more than a decade, IEA warns",
+   "publisher": "Carbon Pulse",
+   "date": "2026-11",
+   "url": "https://carbon-pulse.com/?p=566835"
+  },
+  {
+   "n": 96,
+   "title": "Canadian trucking's 2027 port and rail labour calendar",
+   "publisher": "Rose Rocket (blogue)",
+   "date": "2026",
+   "url": "https://www.roserocket.com/blog/strike-season-starts-on-your-load-board-canadian-trucking-s-2027-port-and-rail-labour-calendar"
+  },
+  {
+   "n": 97,
+   "title": "Iran live updates: Trump says Iran 'looking at gases' and 'biological weapons' amid dirty bomb report",
+   "publisher": "ABC News",
+   "date": "2026-11-18",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071"
+  },
+  {
+   "n": 98,
+   "title": "Kuwait, Bahrain face new Iran attacks after US strike on Qeshm Island",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-18",
+   "url": "https://aljazeera.com/news/2026/11/18/kuwait-bahrain-face-new-iran-attacks-after-us-strike-on-qeshm-island"
+  },
+  {
+   "n": 99,
+   "title": "Russian attacks kill 5, injure 15 across Ukraine over past day, as Russia continues energy assault",
+   "publisher": "Kyiv Independent",
+   "date": "2026-11-18",
+   "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-15-across-ukraine-over-past-day-as-russia-continues-energy-assault/"
+  },
+  {
+   "n": 100,
+   "title": "Russian Offensive Campaign Assessment, November 18, 2026",
+   "publisher": "ISW / Critical Threats",
+   "date": "2026-11-18",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-18-2026"
+  },
+  {
+   "n": 101,
+   "title": "Trump-Putin-Xi meeting updates: leaders at historic summit chart 'different course'",
+   "publisher": "ABC News",
+   "date": "2026-11-19",
+   "url": "https://abcnews.com/Politics/live-updates/trump-asia-trip-2026/?id=138187702"
+  },
+  {
+   "n": 102,
+   "title": "APEC live: Trump, Xi, Putin commit to 'stable energy flows', nuclear talks",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-19",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/19/apec-live-trump-xi-and-putin-to-meet-in-historic-three-way-china-summit"
+  },
+  {
+   "n": 103,
+   "title": "Xi, Trump, Putin agree to increase oil production, supply (live blog)",
+   "publisher": "Bloomberg",
+   "date": "2026-11-19",
+   "url": "https://www.bloomberg.com/news/live-blog/2026-11-19/trump-xi-putin-trilateral-2026"
+  },
+  {
+   "n": 104,
+   "title": "Carney meets Xi ahead of APEC summit: trade deals extended",
+   "publisher": "Global News",
+   "date": "2026-11-17",
+   "url": "https://globalnews.ca/news/12153994/carney-xi-meeting-apec-summit/"
+  },
+  {
+   "n": 105,
+   "title": "US criticises Ukraine's deep strike campaign against Russia",
+   "publisher": "Euronews",
+   "date": "2026-11-17",
+   "url": "https://www.euronews.com/2026/11/17/us-criticises-ukraines-deep-strike-campaign-against-russia"
+  },
+  {
+   "n": 106,
+   "title": "US crude stocks, gasoline and distillate inventories rise, EIA says",
+   "publisher": "BOE Report (Reuters)",
+   "date": "2026-11-18",
+   "url": "https://boereport.com/2026/11/18/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says/"
+  },
+  {
+   "n": 107,
+   "title": "Russian attacks kill 17 in Ukraine after Trump strikes diesel deal with Putin",
+   "publisher": "Washington Times",
+   "date": "2026-10-10",
+   "url": "https://www.washingtontimes.com/news/2026/oct/10/least-17-killed-ukraine-russian-attacks-trump-strikes-diesel-deal/"
+  },
+  {
+   "n": 108,
+   "title": "Hydro-Québec projects deficit that could force it to rely on U.S. and other provinces",
+   "publisher": "La Presse canadienne (Narcity)",
+   "date": "2026-11-03",
+   "url": "https://www.narcity.com/hydro-quebec-projecting-energy-deficit"
+  },
+  {
+   "n": 109,
+   "title": "Black-out mondial le 17 novembre? On t'explique la rumeur qui a fait le tour du Web",
+   "publisher": "Narcity Québec",
+   "date": "2026-11",
+   "url": "https://www.narcity.com/fr/black-out-mondial-17-novembre-rumeur-test-alerte"
+  },
+  {
+   "n": 110,
+   "title": "Upcoming events: interest rate announcement, December 9, 2026",
+   "publisher": "Bank of Canada",
+   "date": "2026",
+   "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+  },
+  {
+   "n": 111,
+   "title": "Gestion de la demande de pointe (période du 1er décembre au 31 mars, hiver 2025-2026)",
+   "publisher": "Université McGill (Hydro-Québec)",
+   "date": "2025",
+   "url": "https://www.mcgill.ca/facilities/fr/propos/utilities/gestion-de-la-demande-de-pointe"
+  },
+  {
+   "n": 112,
+   "title": "Weekly Petroleum Status Report",
+   "publisher": "U.S. Energy Information Administration",
+   "date": "hebdo",
+   "url": "https://www.eia.gov/petroleum/supply/weekly/"
+  },
+  {
+   "n": 113,
+   "title": "Ransomware attack disrupts local emergency alert system across US (OnSolve CodeRED)",
+   "publisher": "SecurityWeek",
+   "date": "2026-11-22",
+   "url": "https://www.securityweek.com/ransomware-attack-disrupts-local-emergency-alert-system-across-us/amp/"
+  },
+  {
+   "n": 114,
+   "title": "OHA confirms state's first human case of avian influenza of 2026",
+   "publisher": "Oregon Health Authority",
+   "date": "2026-11-19",
+   "url": "https://www.oregon.gov/oha/ERD/Pages/OHA-confirms-states-first-human-case-of-avian-influenza-of-2026-11.19.2026.aspx"
+  },
+  {
+   "n": 115,
+   "title": "What's behind Iran's escalation of attacks in the Gulf?",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-22",
+   "url": "https://www.aljazeera.com/news/2026/11/22/whats-behind-irans-escalation-of-attacks-in-the-gulf"
+  },
+  {
+   "n": 116,
+   "title": "Will heating oil prices go down? Predictions (EIA data, week of 16 Nov 2026)",
+   "publisher": "Global Oil Shock (source secondaire)",
+   "date": "2026-11-17",
+   "url": "https://globaloilshock.com/en/countries/united-states/heating-oil-price-predictions/"
+  },
+  {
+   "n": 117,
+   "title": "Russian missiles hit Poland: what happened, and could NATO respond?",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-21",
+   "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"
+  },
+  {
+   "n": 118,
+   "title": "Trump: 'Little' missiles in Poland 'a mistake;' PM Tusk disagrees",
+   "publisher": "UPI",
+   "date": "2026-11-21",
+   "url": "https://www.upi.com/Top_News/World-News/2026/11/21/poland-russia-missiles-trump/4031795283583/"
+  },
+  {
+   "n": 119,
+   "title": "Iranian attacks in the Strait of Hormuz are at the highest levels since the conflict began",
+   "publisher": "CNN",
+   "date": "2026-11-22",
+   "url": "https://www.cnn.com/2026/11/22/middleeast/hormuz-attacks-highest-levels-iran-war-intl"
+  },
+  {
+   "n": 120,
+   "title": "Brent crude price $92.57: 8 days to OPEC+ 2027 quota call",
+   "publisher": "FinanceFeeds",
+   "date": "2026-11-21",
+   "url": "https://financefeeds.com/brent-crude-oil-price-92-57-saturday-week-ahead-opec-plus-29-november-bull-96-bear-89/"
+  },
+  {
+   "n": 121,
+   "title": "They plan to increase refined fuels for all nations. The text names neither barrels nor dates.",
+   "publisher": "Energy News Beat",
+   "date": "2026-11",
+   "url": "https://energynewsbeat.co/diesel/they-plan-to-increase-refined-fuels-for-all-nations-the-text-names-neither-barrels-nor-dates/"
+  },
+  {
+   "n": 122,
+   "title": "Energy markets find little substance in Shenzhen summit promises",
+   "publisher": "Arabian Post (IPA)",
+   "date": "2026-11",
+   "url": "https://thearabianpost.com/energy-markets-find-little-substance-in-shenzhen-summit-promises/"
+  },
+  {
+   "n": 123,
+   "title": "Doral at the center of G20 (summit December 14–15, 2026)",
+   "publisher": "City of Doral",
+   "date": "2026",
+   "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+  },
+  {
+   "n": 124,
+   "title": "Iran orders Hormuz closed 'further day by day' as Qatar seeks to revive peace talks",
+   "publisher": "Euronews",
+   "date": "2026-11-24",
+   "url": "https://www.euronews.com/2026/11/24/iran-orders-hormuz-closed-further-day-by-day-as-qatar-seeks-to-revive-peace-talks"
+  },
+  {
+   "n": 125,
+   "title": "Oil prices near three-month lows as rising supply offsets Hormuz threat",
+   "publisher": "BOE Report (Reuters)",
+   "date": "2026-11-23",
+   "url": "https://boereport.com/2026/11/23/oil-prices-near-three-month-lows-as-rising-supply-offsets-hormuz-threat/"
+  },
+  {
+   "n": 126,
+   "title": "Brent falls 3.5% as Sharara restarts",
+   "publisher": "Oil & Gas Middle East",
+   "date": "2026-11-23",
+   "url": "https://www.oilandgasmiddleeast.com/news/hormuz-tankers-mine-claims"
+  },
+  {
+   "n": 127,
+   "title": "NATO to meet after Russia-Ukraine war once again inches onto European territory",
+   "publisher": "NPR",
+   "date": "2026-11-23",
+   "url": "https://www.npr.org/2026/11/23/nx-s1-6050245/nato-to-meet-after-russia-ukraine-war-once-again-inches-onto-european-territory"
+  },
+  {
+   "n": 128,
+   "title": "NATO to offer Poland 'strong support' after Russian missiles enter its airspace",
+   "publisher": "Kyiv Post",
+   "date": "2026-11-23",
+   "url": "https://www.kyivpost.com/post/90893"
+  },
+  {
+   "n": 129,
+   "title": "Hungary's Magyar meets Zelenskyy in Ukraine in sharp break with Orbán era",
+   "publisher": "Euronews",
+   "date": "2026-11-24",
+   "url": "https://www.euronews.com/2026/11/24/hungarys-magyar-meets-zelenskyy-in-ukraine-in-sharp-break-with-orban-era"
+  },
+  {
+   "n": 130,
+   "title": "Trump eyes 2027 to 'see what happens' with Iran",
+   "publisher": "Al-Monitor",
+   "date": "2026-11-19",
+   "url": "https://www.al-monitor.com/originals/2026/11/trump-eyes-2027-see-what-happens-iran"
+  },
+  {
+   "n": 131,
+   "title": "Early Edition: November 24, 2026 (revue de presse AP, Reuters, BBC, Politico)",
+   "publisher": "Just Security",
+   "date": "2026-11-24",
+   "url": "https://www.justsecurity.org/165763/early-edition-november-24-2026/"
+  },
+  {
+   "n": 132,
+   "title": "Saudi defences destroy drones in Ras Tanura as footage shows smoke from refinery",
+   "publisher": "The National",
+   "date": "2026-11-25",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/11/25/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery/"
+  },
+  {
+   "n": 133,
+   "title": "Brent up 3.5% on 25 Nov as Houthis claim Saudi refinery attack",
+   "publisher": "Nation Thailand",
+   "date": "2026-11-25",
+   "url": "https://www.nationthailand.com/news/world/40073934"
+  },
+  {
+   "n": 134,
+   "title": "US crude and fuel inventories rise, EIA says",
+   "publisher": "BOE Report (Reuters)",
+   "date": "2026-11-25",
+   "url": "https://boereport.com/2026/11/25/us-crude-and-fuel-inventories-rise-eia-says/"
+  },
+  {
+   "n": 135,
+   "title": "Iran live updates: Trump says war 'funded' through January, Houthis claim new attacks",
+   "publisher": "ABC News",
+   "date": "2026-11-25",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  },
+  {
+   "n": 136,
+   "title": "Kushner admits Putin is uninterested in ceasefire, calls Russia's invasion of Ukraine a 'proxy war'",
+   "publisher": "Kyiv Post",
+   "date": "2026-11-25",
+   "url": "https://kyivpost.com/post/91223"
+  },
+  {
+   "n": 137,
+   "title": "Iran denies Kuwait attack that killed 2 Italians; Houthis target Saudi refinery (live)",
+   "publisher": "The New Arab",
+   "date": "2026-11-26",
+   "url": "https://www.newarab.com/news/iran-denies-deadly-kuwait-attack-houthis-target-saudi-refinery"
+  },
+  {
+   "n": 138,
+   "title": "Brent gains 2.07% on 26 Nov as OPEC+ weighs 2027 quotas",
+   "publisher": "Nation Thailand",
+   "date": "2026-11-26",
+   "url": "https://www.nationthailand.com/news/world/40073981"
+  },
+  {
+   "n": 139,
+   "title": "Trump, NATO chief caution Russia as attacks on Ukraine's energy infrastructure intensify",
+   "publisher": "CNBC",
+   "date": "2026-11-26",
+   "url": "https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html"
+  },
+  {
+   "n": 140,
+   "title": "Rutte warns Russia's war machine could threaten Europe after Ukraine war",
+   "publisher": "Fox News",
+   "date": "2026-11-26",
+   "url": "https://www.foxnews.com/world/nato-warns-putin-could-strike-european-army-responds-points-us-military-model"
+  },
+  {
+   "n": 141,
+   "title": "Opec+ fails to agree on key 2027 decisions as rifts emerge",
+   "publisher": "Business Day (Bloomberg)",
+   "date": "2026-11-29",
+   "url": "https://www.businessday.co.za/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/"
+  },
+  {
+   "n": 142,
+   "title": "OPEC+ defers 2027 quota decision to June",
+   "publisher": "bne IntelliNews",
+   "date": "2026-11-30",
+   "url": "https://www.intellinews.com/opec-defers-2027-quota-decision-to-june-489342"
+  },
+  {
+   "n": 143,
+   "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
+   "publisher": "Al Jazeera",
+   "date": "2026-11-30",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+  },
+  {
+   "n": 144,
+   "title": "Baisse incroyable du prix de l'essence dans ces stations-service",
+   "publisher": "Noovo Info",
+   "date": "2026-11-19",
+   "url": "https://www.noovo.info/nouvelles/economie/article/baisse-incroyable-du-prix-de-lessence-dans-ces-stations-service-ou-est-ce-le-moins-cher/"
+  },
+  {
+   "n": 145,
+   "title": "Five killed as Russia carries out daytime ballistic missile attack on Kyiv",
+   "publisher": "ABC (Australie)",
+   "date": "2026-12-01",
+   "url": "https://abc.net.au/news/2026-12-01/russia-ukraine-hit-by-ballistic-missiles-zelenskyy/107449482"
+  },
+  {
+   "n": 146,
+   "title": "Russia kills 6 in Ukraine attack; U.K. summons Russian diplomat after embassy damaged",
+   "publisher": "NBC News (AP)",
+   "date": "2026-12-01",
+   "url": "https://nbcnews.com/world/ukraine/russia-fires-drones-ukraine-zelenskyy-warns-intense-attack-rcna612147"
+  },
+  {
+   "n": 147,
+   "title": "Oil falls and marks first monthly loss since June on Middle East exports",
+   "publisher": "Yahoo Finance (Reuters)",
+   "date": "2026-11-30",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+  },
+  {
+   "n": 148,
+   "title": "Why is oil up today? WTI crude jumps 4.9% to $86.47 as Iran attacks on Hormuz tankers intensify",
+   "publisher": "Around Prague",
+   "date": "2026-12-01",
+   "url": "https://aroundprague.cz/en/news/us/why-is-oil-up-today-wti-crude-jumps-4-9-to-86-47-as-iran-attacks-on-hormuz"
+  },
+  {
+   "n": 149,
+   "title": "Iran live updates: IRGC Navy claims 3 tankers hit mines in Strait of Hormuz",
+   "publisher": "Yahoo News (ABC)",
+   "date": "2026-11-30",
+   "url": "https://www.yahoo.com/news/us/articles/iran-live-updates-centcom-claims-094954861.html"
+  },
+  {
+   "n": 150,
+   "title": "Iran war updates (live)",
+   "publisher": "CBS News",
+   "date": "2026-12-01",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+  },
+  {
+   "n": 151,
+   "title": "Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form'",
+   "publisher": "ABC News",
+   "date": "2026-12-01",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+  },
+  {
+   "n": 152,
+   "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+   "publisher": "The Boston Globe (AP)",
+   "date": "2026-12-01",
+   "url": "https://www.bostonglobe.com/2026/12/01/world/estonia-closes-its-border-with-russia-after-officials-blame-moscow-sabotage-arson-plots/"
+  },
+  {
+   "n": 153,
+   "title": "Trump ends Iran deal push; Tehran threatens Gulf oil exports",
+   "publisher": "The Boston Report",
+   "date": "2026-12-02",
+   "url": "https://thebostonreport.com/2026/12/02/trump-no-iran-deal-tehran-threatens-gulf-oil-exports-blockade"
+  },
+  {
+   "n": 154,
+   "title": "Middle East conflict: Trump rules out Iran deal; Saudi Arabia, Qatar deepen defence ties",
+   "publisher": "Gulf News",
+   "date": "2026-12-02",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-trump-rules-out-iran-deal-saudi-arabia-qatar-deepen-defence-ties-1.500768384"
+  },
+  {
+   "n": 155,
+   "title": "Iran is testing the limits of Trump's blockade, but struggling to break through",
+   "publisher": "The Washington Post",
+   "date": "2026-12-03",
+   "url": "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/"
+  },
+  {
+   "n": 156,
+   "title": "Kushner reports positive progress in Ukraine-Russia peace talks",
+   "publisher": "Perspecta (synthèse)",
+   "date": "2026-12-02",
+   "url": "https://perspecta.news/story/kushner-reports-positive-progress-in-ukraine-russia-peace-2f58c79d-c993-44e7-9738-a4b8bb49e9f5"
+  },
+  {
+   "n": 157,
+   "title": "EIA WPSR summary for week ending 11-27-26",
+   "publisher": "Tim Dallinger (Substack)",
+   "date": "2026-12-02",
+   "url": "https://timdallinger.substack.com/p/eia-wpsr-summary-for-week-ending-f02"
+  },
+  {
+   "n": 158,
+   "title": "US EIA distillate stocks change (Nov/27) 1.193M vs. exp. 1.9M",
+   "publisher": "Newsquawk",
+   "date": "2026-12-02",
+   "url": "https://www.newsquawk.com/headlines/us-eia-distillate-stocks-change-nov27-1193m-vs-exp-19m-prev-0715m"
+  },
+  {
+   "n": 159,
+   "title": "Oil markets have become dangerously comfortable with tanker attacks (et : Iran threatens oil pipelines and export terminals across the Gulf)",
+   "publisher": "OilPrice.com",
+   "date": "2026-12-03",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Markets-Have-Become-Dangerously-Comfortable-With-Tanker-Attacks.html"
+  },
+  {
+   "n": 160,
+   "title": "Iran's Revolutionary Guards say three oil tankers hit naval mines in Strait of Hormuz",
+   "publisher": "gCaptain (Reuters)",
+   "date": "2026-12-04",
+   "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+  },
+  {
+   "n": 161,
+   "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-04",
+   "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war"
+  },
+  {
+   "n": 162,
+   "title": "Rubio told NATO allies Russia isn't serious about Ukraine peace",
+   "publisher": "Bloomberg",
+   "date": "2026-12-03",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/rubio-told-nato-allies-russia-isn-t-serious-about-ukraine-peace"
+  },
+  {
+   "n": 163,
+   "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-03",
+   "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in"
+  },
+  {
+   "n": 164,
+   "title": "ISW Russian Offensive Campaign Assessment, December 3, 2026",
+   "publisher": "Kyiv Post (ISW)",
+   "date": "2026-12-03",
+   "url": "https://www.kyivpost.com/post/92026"
+  },
+  {
+   "n": 165,
+   "title": "Bank of Canada to raise interest rates on December 9 and again next year (Reuters poll)",
+   "publisher": "Kitco (Reuters)",
+   "date": "2026-12-04",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year"
+  },
+  {
+   "n": 166,
+   "title": "Banque du Canada : taux et inflation (aperçu du 4 décembre 2026)",
+   "publisher": "Desjardins Études économiques",
+   "date": "2026-12-04",
+   "url": "https://www.desjardins.com/en/savings-investment/economic-studies/canada-boc-interest-rates-inflation-4-december-2026.html"
+  },
+  {
+   "n": 167,
+   "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+   "publisher": "CNBC",
+   "date": "2026-12-07",
+   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+  },
+  {
+   "n": 168,
+   "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-05",
+   "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+  },
+  {
+   "n": 169,
+   "title": "Iran says U.S. has signaled interest in Hormuz plan despite Trump's rhetoric",
+   "publisher": "MS NOW",
+   "date": "2026-12-06",
+   "url": "https://www.ms.now/news/us-iran-war-talks-strait-of-hormuz-doha"
+  },
+  {
+   "n": 170,
+   "title": "Fil d'actualité : l'Europe définit un cadre de négociation et un mécanisme de sanctions réversibles (Politico) ; besoins de 82,4 G€ en 2027",
+   "publisher": "Kyiv Independent",
+   "date": "2026-12-07",
+   "url": "https://kyivindependent.com/"
+  },
+  {
+   "n": 172,
+   "title": "War in Ukraine (attaque de drones de jour sur Kyiv, 3/12)",
+   "publisher": "Euronews",
+   "date": "2026-12-03",
+   "url": "https://www.euronews.com/tag/war-in-ukraine"
+  },
+  {
+   "n": 173,
+   "title": "Oil prices fall Friday as U.S. job losses and rising inventories fuel oversupply concerns — WTI $83.15, Brent $91.63",
+   "publisher": "EnergyNow",
+   "date": "2026-12-04",
+   "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+  },
+  {
+   "n": 174,
+   "title": "Trump is exercising \"strategic patience\" as Iran's oil revenue will run out by end of year, CIA says",
+   "publisher": "CBS News",
+   "date": "2026-12",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+  },
+  {
+   "n": 175,
+   "title": "Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+   "publisher": "Banque du Canada",
+   "date": "2026-12-09",
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+  },
+  {
+   "n": 176,
+   "title": "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+   "publisher": "Yahoo Finance Canada",
+   "date": "2026-12-09",
+   "url": "https://ca.finance.yahoo.com/news/bank-canada-set-final-interest-090007865.html"
+  },
+  {
+   "n": 177,
+   "title": "Iran war live: Tehran wants 'real' peace deal; missile downed over Riyadh",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-08",
+   "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+  },
+  {
+   "n": 178,
+   "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+   "publisher": "CNBC",
+   "date": "2026-12-08",
+   "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html"
+  },
+  {
+   "n": 179,
+   "title": "Ukrinform newsletter 08/12/2026",
+   "publisher": "Ukrinform",
+   "date": "2026-12-08",
+   "url": "https://ukrinformsubscription.substack.com/p/newsletter-08122026"
+  },
+  {
+   "n": 180,
+   "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+   "publisher": "The Star (Reuters)",
+   "date": "2026-12-11",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/11/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster"
+  },
+  {
+   "n": 181,
+   "title": "Putin's year-end news conference: What are the key takeaways?",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-10",
+   "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+  },
+  {
+   "n": 182,
+   "title": "Oil settles lower on hefty US crude stock build",
+   "publisher": "The Star (Reuters)",
+   "date": "2026-12-10",
+   "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build"
+  },
+  {
+   "n": 183,
+   "title": "Qatar condemns Iran's attacks on gas carrier 'Umm Slal'",
+   "publisher": "Al Jazeera",
+   "date": "2026-12-08",
+   "url": "https://www.aljazeera.com/amp/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
+  },
+  {
+   "n": 184,
+   "title": "Bulletin d'information 2026-9 : réduction temporaire de la taxe sur les carburants",
+   "publisher": "Finances Québec",
+   "date": "2026-12-10",
+   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Bulletins/FR/BULFR_2026-9.pdf"
+  },
+  {
+   "n": 185,
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve",
+   "date": "2026-12-09",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "n": 186,
+   "title": "Unemployment Insurance Websites Down in Several US States After Suspected Cyberattack",
+   "publisher": "US News (Reuters)",
+   "date": "2026-12-09",
+   "url": "https://www.usnews.com/news/us/articles/2026-12-09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack"
+  },
+  {
+   "n": 187,
+   "title": "Iran announces two-year Hormuz ban for ships visiting Israeli ports",
+   "publisher": "Iran International",
+   "date": "2026-12-10",
+   "url": "https://www.iranintl.com/en/202612107460"
+  },
+  {
+   "n": 188,
+   "title": "Russian strikes hit energy, water and logistics in eight Ukrainian oblasts",
+   "publisher": "Ukrainska Pravda",
+   "date": "2026-12-10",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067079/"
+  },
+  {
+   "n": 189,
+   "title": "Strait of Hormuz News, December 10, 2026: Straits Daily Brief",
+   "publisher": "Straits.live",
+   "date": "2026-12-10",
+   "url": "https://straits.live/briefs/2026-12-10"
+  },
+  {
+   "n": 190,
+   "title": "Iran Shipping Update, December 10, 2026",
+   "publisher": "UANI",
+   "date": "2026-12-10",
+   "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-10-2026"
+  },
+  {
+   "n": 191,
+   "title": "Canada unveils new foreign policy to cut US reliance",
+   "publisher": "AP (WCAX)",
+   "date": "2026-12-09",
+   "url": "https://www.wcax.com/2026/12/09/canada-unveils-new-foreign-policy-cut-us-reliance/"
+  },
+  {
+   "n": 192,
+   "title": "India's Modi visits Canada with a free trade deal in sight",
+   "publisher": "ABC News (AP)",
+   "date": "2026-12-10",
+   "url": "https://abcnews.com/Business/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838418"
+  },
+  {
+   "n": 193,
+   "title": "US admiral warns of China's growing confidence over Taiwan",
+   "publisher": "Stars and Stripes",
+   "date": "2026-12-09",
+   "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-09/paparo-china-taiwan-space-interceptor-23709047.html"
+  }
+ ],
+ "caveat": "Les mesures du trafic d'Ormuz se contredisent (PortWatch vs UANI, groupe militant) ; vote de la Chambre et investiture d'Eisenkot connus par une seule dépêche Reuters ; stock de distillats calculé, pas publié ; pas de clôture fiable du Brent le 10/12.",
+ "focus": {
+  "title": "Diesel",
+  "why": "L'essence touche le budget ; le diesel fait rouler les camions d'épicerie et de pharmacie, les ambulances, les génératrices de secours et le chauffage au mazout. La question n'est pas le prix, mais combien de jours on tient.",
+  "metrics": [
+   {
+    "name": "Jours de stock de diesel (É.-U.)",
+    "value": "27,9 jours",
+    "context": "sem. du 2/10 ; ~29–31 jours en novembre 2025 [57]",
+    "status": "surveille"
+   },
+   {
+    "name": "Stocks de distillats (É.-U.)",
+    "value": "≈ 112,7 Mb",
+    "context": "+5,9 Mb sem. du 4/12, près de 4 Mb au-dessus des attentes ; calculé à partir des 106,8 Mb du 27/11 [182][157]",
+    "status": "surveille"
+   },
+   {
+    "name": "Stocks de la côte Est (alimente le nord-est)",
+    "value": "~30 % sous la moyenne",
+    "context": "octobre ; l'EIA prévoit ~20 % sous la moyenne tout l'hiver [52]",
+    "status": "alerte"
+   },
+   {
+    "name": "Réserve stratégique du Canada",
+    "value": "aucune",
+    "context": "seul pays du G7 sans réserve de pétrole [58]",
+    "status": "alerte"
+   },
+   {
+    "name": "Dépendance du Québec à une raffinerie",
+    "value": "~70 %",
+    "context": "part des carburants fournis par Valero Lévis [56]",
+    "status": "surveille"
+   },
+   {
+    "name": "Réserve de mazout du Nord-Est (É.-U.)",
+    "value": "~300 000 barils débloqués",
+    "context": "novembre : signal que Washington anticipe la tension [53]",
+    "status": "surveille"
+   },
+   {
+    "name": "Prix du diesel au Québec",
+    "value": "≈ 2,39 $/L",
+    "context": "moyenne provinciale, sem. du 2/11 [55]",
+    "status": "ok"
+   },
+   {
+    "name": "Raffinage russe hors service",
+    "value": "~20–35 %",
+    "context": "frappes ukrainiennes depuis fin octobre [67] ; mais Washington autorise le diesel russe depuis le 9/10 (300 000 t, puis 500 000 t en novembre) [107]",
+    "status": "surveille"
+   }
+  ],
+  "cascade": [
+   {
+    "stage": "C0",
+    "delay": "actuel",
+    "label": "Prix élevés",
+    "effect": "Le mazout de chauffage recule à 5,72 $ US/gal (16/11) contre 6,14 la semaine précédente, mais reste bien au-dessus de l'an dernier [116] ; les transporteurs répercutent encore la hausse [50].",
+    "status": "en_cours"
+   },
+   {
+    "stage": "C1",
+    "delay": "actuel",
+    "label": "Stocks régionaux bas",
+    "effect": "Peu de marge avant l'hiver dans le nord-est : un froid intense ou un arrêt de raffinerie suffit à créer un manque [52].",
+    "status": "en_cours"
+   },
+   {
+    "stage": "C2",
+    "delay": "J0 – J3",
+    "label": "Allocation et stations à sec",
+    "effect": "Les distributeurs livrent d'abord leurs contrats ; des stations ferment, des files d'attente se forment. En 2000 au Royaume-Uni, ~3 000 stations à sec en 4 jours [59].",
+    "status": "surveille"
+   },
+   {
+    "stage": "C3",
+    "delay": "J2 – J5",
+    "label": "Livraisons ralenties",
+    "effect": "Épiceries et pharmacies moins approvisionnées, achats de panique, rationnement en magasin, comme au Royaume-Uni en 2000 [59].",
+    "status": "inactif"
+   },
+   {
+    "stage": "C4",
+    "delay": "J3 – J7",
+    "label": "Services essentiels dégradés",
+    "effect": "Ambulances limitées aux urgences, opérations reportées, écoles et collectes perturbées : le personnel et les véhicules ne peuvent plus rouler [59].",
+    "status": "inactif"
+   },
+   {
+    "stage": "C5",
+    "delay": "J7 et plus",
+    "label": "Chauffage et secours en hiver",
+    "effect": "Livraisons de mazout priorisées, génératrices d'hôpitaux et d'usines d'eau à réapprovisionner : risque élevé si cela coïncide avec une vague de froid.",
+    "status": "inactif"
+   }
+  ],
+  "note": "Les délais viennent d'un précédent (Royaume-Uni, septembre 2000) et d'un raisonnement : ce sont des ordres de grandeur, pas des prévisions."
+ },
+ "theaters": [
+  {
+   "id": "mo",
+   "name": "Moyen-Orient",
+   "level": 3,
+   "note": "Netanyahou évincé : Eisenkot Premier ministre (10/12). Le Qatar accuse l'Iran d'avoir frappé le méthanier Umm Slal. L'Iran interdira Ormuz aux navires passés par Israël dès le 1/1. Trafic : mesures contradictoires [180][183][187]."
+  },
+  {
+   "id": "ru",
+   "name": "Russie – Ukraine",
+   "level": 3,
+   "note": "Poutine (10/12) : prise de tout Donetsk visée d'ici le printemps, aucun calendrier de paix. Frappes russes sur l'énergie dans 8 régions ukrainiennes ; l'Ukraine frappe deux dépôts pétroliers à Krasnodar [181][188][182]."
+  },
+  {
+   "id": "ap",
+   "name": "Asie – Pacifique",
+   "level": 2,
+   "note": "L'amiral Paparo (É.-U.) : la confiance de la Chine grandit et « le moment approche » pour Taïwan ; exercices chinois les plus importants cette année. Taïwan demande 35 G$ de défense pour 2027 [193]."
+  },
+  {
+   "id": "eu",
+   "name": "Europe – OTAN",
+   "level": 3,
+   "note": "Poutine promet de renforcer Kaliningrad, entre la Lituanie et la Pologne, et vante son arsenal nucléaire ; il dit ne pas vouloir attaquer l'Europe. La Lituanie veut abattre des missiles russes au-dessus de l'Ukraine [181][179]."
+  },
+  {
+   "id": "am",
+   "name": "Amériques",
+   "level": 1,
+   "note": "La Fed relève son taux à 4–4,25 % et prévoit d'autres hausses en 2027 (9/12). La Chambre vote pour freiner la guerre contre l'Iran. Ottawa présente une politique étrangère pour réduire la dépendance aux É.-U. [185][180][191]."
+  }
+ ],
+ "watch": [
+  {
+   "id": "pan",
+   "name": "Pannes techniques et cyber",
+   "level": 2,
+   "note": "Assurance-chômage hors ligne dans au moins 8 États américains après une cyberattaque présumée ; enquête criminelle ouverte (9/12). Un député iranien évoque la coupure des câbles d'Ormuz [186][177].",
+   "local": "Au Canada, En Alerte est un système distinct ; une radio à piles reste la meilleure assurance si les réseaux tombent."
+  },
+  {
+   "id": "gaz",
+   "name": "Gaz en Europe",
+   "level": 2,
+   "note": "Le Qatar accuse l'Iran d'avoir frappé le méthanier Umm Slal (7/12), 2e méthanier touché en une semaine ; un drone houthi frappe une installation gazière saoudienne [183][182].",
+   "local": "Indirect : l'Europe achète plus de GNL et de diesel américains, ce qui tend les prix du chauffage et du diesel dans le nord-est."
+  },
+  {
+   "id": "eng",
+   "name": "Engrais et prix alimentaires",
+   "level": 1,
+   "note": "Urée à 662 $ US/t au détail début novembre, au-dessus d'il y a un an ; les analystes prévoient des prix élevés jusqu'au printemps 2027 [89][90].",
+   "local": "Effet décalé de 6 à 12 mois sur l'épicerie (céréales, viande, produits laitiers) : à prévoir dans le budget 2027."
+  },
+  {
+   "id": "sab",
+   "name": "Sabotage d'infrastructures",
+   "level": 1,
+   "note": "L'Estonie ferme sa frontière routière avec la Russie après un projet d'incendie d'une usine de drones (8 Lettons détenus) ; l'AP recense plus de 225 incidents liés à la Russie en Europe depuis 2022 [152].",
+   "local": "Le Québec dépend d'une raffinerie (Lévis, ~70 % des carburants) : un acte isolé y aurait un effet direct [56]."
+  },
+  {
+   "id": "h5n",
+   "name": "Grippe aviaire H5N1",
+   "level": 1,
+   "note": "Quatre cas humains liés à des vaches laitières cet automne : trois à Yakima (Washington, un décès) et un en Oregon (19/11, symptômes légers). Aucune transmission interhumaine [114][92].",
+   "local": "Aucun effet direct. Seuil d'alerte : une transmission entre humains."
+  },
+  {
+   "id": "res",
+   "name": "Réseau électrique du Québec",
+   "level": 1,
+   "note": "Plus de 1 500 frappes russes sur le réseau ukrainien depuis septembre ; coupures à Dnipro et Tchernihiv. En Iran, délestages quotidiens faute de combustible [188][187].",
+   "local": "Effet attendu surtout sur les tarifs et les importations ; par grand froid, un appel à réduire la consommation reste le premier signal."
+  },
+  {
+   "id": "tau",
+   "name": "Taux et crédit des ménages",
+   "level": 2,
+   "note": "La Fed relève son taux à 4–4,25 % et prévoit 2 à 3 hausses en 2027 ; la Banque du Canada est à 2,75 % depuis le 9/12 [185][175].",
+   "local": "Hypothèque : un renouvellement en 2027 se ferait à un taux plus élevé ; simuler le paiement avec 0,5 point de plus."
+  }
+ ],
+ "drills": [
+  {
+   "date": "2026-11-18",
+   "zone": "Québec",
+   "title": "Test Québec En Alerte (cellulaires, radio, télé)",
+   "verdict": "test_officiel",
+   "what": "Test annuel du ministère de la Sécurité intérieure à 13 h 55 : message en français et en anglais, aucun danger, aucune action requise [85].",
+   "sources": [
+    85
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "zone": "États-Unis",
+   "title": "Test du système d'alerte de la FEMA",
+   "verdict": "test_officiel",
+   "what": "Interruption brève de la radio et de la télé dans six États, dont le Colorado. La loi impose un test au moins tous les 3 ans [84].",
+   "sources": [
+    84
+   ]
+  },
+  {
+   "date": "non fixée",
+   "zone": "France",
+   "title": "Exercice national de black-out",
+   "verdict": "exercice_sur_table",
+   "what": "Exercice sur table : décisions simulées à huis clos, sans aucune coupure de courant réelle [86].",
+   "rumor": "Des articles parlent d'une « coupure sur tout le territoire » ; la date (novembre 2026 ou 2027) n'est pas confirmée [86].",
+   "sources": [
+    86
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "zone": "États-Unis",
+   "title": "Alerte de « bombe sale » à Washington",
+   "verdict": "a_confirmer",
+   "what": "Des services américains ont capté des échanges évoquant une « bombe sale » ; leur crédibilité n'est pas vérifiée. Trump : pas de raison de paniquer [97].",
+   "sources": [
+    97
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "title": "Iran : réserves de pétrole à sec sous le blocus naval ?",
+   "decision": "suivre",
+   "why": "Pas de chiffre sur les réserves, mais Washington vise une contraction de 25 % de l'économie iranienne et Téhéran parle de « guerre économique silencieuse » ; l'escalade à Ormuz va dans ce sens [115].",
+   "sources": [
+    115
+   ]
+  },
+  {
+   "title": "Satellite russe à arme nucléaire (informations non confirmées)",
+   "decision": "verifier",
+   "why": "Rapports relayés par la BBC, démentis par le Kremlin. Une explosion en orbite couperait GPS, télécoms et paiements : effet direct sur le canal pannes [131].",
+   "sources": [
+    131
+   ]
+  },
+  {
+   "title": "Russie : pénurie de carburants, terminaux d'export convertis en import ?",
+   "decision": "suivre",
+   "why": "Selon Kommersant, Moscou envisage d'importer des carburants à cause des frappes ukrainiennes sur ses raffineries. Si la Russie exporte moins de diesel, le marché mondial du diesel se tend [182].",
+   "sources": [
+    182
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-12",
+   "label": "Visite de Modi à Ottawa",
+   "why": "Accord de libre-échange Canada–Inde attendu : diversification hors des États-Unis.",
+   "sources": [
+    192
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "label": "Sommet du G20 à Miami (14–15/12)",
+   "why": "Possible rendez-vous Trump–Poutine–Zelensky sur l'Ukraine.",
+   "sources": [
+    123,
+    117
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Québec : taxe sur les carburants −7 ¢/L",
+   "why": "Baisse en vigueur jusqu'au 31/12/2027, diesel et mazout compris.",
+   "sources": [
+    184
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "label": "Fin de convention collective d'un grand chemin de fer canadien (à confirmer)",
+   "why": "Risque de grève ou de lock-out en janvier.",
+   "sources": [
+    96
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "label": "Échéance des hypothèses de décembre (diesel au Québec, Ormuz)",
+   "why": "Bilan de fiabilité de la veille sur décembre."
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Iran : Ormuz interdit aux navires passés par Israël",
+   "why": "Interdiction de 24 mois ; test de la capacité de l'Iran à l'appliquer.",
+   "sources": [
+    187
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Nouveau Congrès américain à majorité démocrate",
+   "why": "Pourrait limiter la guerre contre l'Iran ; Trump la dit « financée » jusqu'en janvier.",
+   "sources": [
+    135
+   ]
+  }
+ ],
+ "contradiction": "Le pétrole baisse sur l'espoir d'une désescalade, mais rien n'a changé en mer : deux méthaniers touchés en une semaine et une nouvelle interdiction iranienne au 1/1. La résolution américaine peut être bloquée par un veto. Le marché anticipe la paix, pas la paix elle-même [180]."
+}

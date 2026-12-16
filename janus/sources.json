@@ -551,6 +551,70 @@
     "cyber"
    ],
    "verifie": false
+  },
+  {
+   "id": "boereport-rss",
+   "title": "BOE Report (dépêches Reuters énergie)",
+   "publisher": "BOE Report / Reuters",
+   "url": "https://boereport.com/feed/",
+   "domains": [
+    "energie",
+    "geo",
+    "supply"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "fed-press",
+   "title": "Federal Reserve – communiqués",
+   "publisher": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "domains": [
+    "social"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "rigzone-rss",
+   "title": "Rigzone – dernières nouvelles pétrole et gaz",
+   "publisher": "Rigzone",
+   "url": "https://www.rigzone.com/news/rss/rigzone_latest.aspx",
+   "domains": [
+    "energie"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "eurasiareview-rss",
+   "title": "Eurasia Review",
+   "publisher": "Eurasia Review",
+   "url": "https://www.eurasiareview.com/feed/",
+   "domains": [
+    "geo",
+    "energie"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "regie-prix-petroliers",
+   "title": "Régie de l'énergie – prix des produits pétroliers",
+   "publisher": "Régie de l'énergie du Québec",
+   "url": "https://www.regie-energie.qc.ca/fr/consommateurs/informations-pratiques/prix-des-produits-petroliers",
+   "domains": [
+    "energie",
+    "social"
+   ],
+   "verifie": false
+  },
+  {
+   "id": "iranintl-en",
+   "title": "Iran International (anglais)",
+   "publisher": "Iran International",
+   "url": "https://www.iranintl.com/en",
+   "domains": [
+    "geo"
+   ],
+   "verifie": false
   }
  ],
  "_non_retenues": {
